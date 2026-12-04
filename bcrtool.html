@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090d18">
-<title>BCR Assistant — Cái / Con</title>
+<title>Tool Baccarat Assistant</title>
 <style>
 :root{--bg:#090d18;--panel:#111a2b;--panel2:#162238;--line:#263650;--text:#edf3ff;--muted:#91a2bd;--cyan:#42d9ff;--green:#38d996;--red:#ff647c;--gold:#ffc96b}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#142b48 0,transparent 38%),radial-gradient(ellipse at 90% 15%,#24183f 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
 .wrap{max-width:1120px;margin:auto;padding:24px 16px 50px}.top{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,#35d7ff,#7465ff);display:grid;place-items:center;font-size:23px;box-shadow:0 8px 28px #35d7ff30}.brand h1{font-size:20px;margin:0;letter-spacing:.4px}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}.status{border:1px solid #245b50;background:#102a28;color:#7df0c4;padding:7px 11px;border-radius:99px;font-size:12px}
-.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:16px}.panel{background:linear-gradient(145deg,#131e31ee,#0e1728f2);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 16px 45px #0003}.hero{grid-row:span 2;min-height:410px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:310px;height:310px;border-radius:50%;background:#3dd9ff0c;filter:blur(10px)}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.hero h2{font-size:25px;margin:8px 0 0}.choice{width:190px;height:190px;border-radius:50%;margin:25px 0 15px;display:grid;place-items:center;background:radial-gradient(circle at 35% 25%,#273e60,#101b30 65%);border:1px solid #426084;box-shadow:inset 0 0 35px #4ddcff19,0 0 45px #38cfff16;position:relative}.choice:after{content:"";position:absolute;inset:10px;border:1px dashed #4adfff66;border-radius:50%}.choice strong{font-size:39px;letter-spacing:1px}.choice small{display:block;color:var(--muted);font-size:12px;font-weight:600;letter-spacing:1px}.choice.cai{border-color:#ff7188;box-shadow:0 0 35px #ff647c22}.choice.con{border-color:#4cdbab;box-shadow:0 0 35px #38d99622}.choice.cai strong{color:#ff8294}.choice.con strong{color:#63e8b7}.sub{color:var(--muted);font-size:13px;max-width:390px}.actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:20px}.btn{border:0;border-radius:12px;padding:12px 17px;font-weight:800;cursor:pointer;color:#08111d;background:linear-gradient(135deg,#57e1ff,#8c9bff);transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}.btn.ghost{background:#1a2940;color:#d9e7ff;border:1px solid #344965}.btn.win{background:linear-gradient(135deg,#36d99a,#75efc3)}.btn.loss{background:linear-gradient(135deg,#ff617b,#ff9a85)}.section-title{font-size:14px;margin:0 0 14px;display:flex;align-items:center;justify-content:space-between}.section-title span{color:var(--muted);font-size:11px;font-weight:500}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:6px}.field input{width:100%;background:#0a1322;border:1px solid #2b3d59;border-radius:10px;padding:11px;color:var(--text);outline:none}.field input:focus{border-color:var(--cyan)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:15px}.stat{background:#0c1626;border:1px solid #243650;border-radius:13px;padding:12px}.stat small{display:block;color:var(--muted);font-size:11px}.stat b{font-size:19px;display:block;margin-top:3px}.green{color:var(--green)}.red{color:var(--red)}.gold{color:var(--gold)}.machine{display:grid;grid-template-columns:1fr 1fr;gap:8px}.machine div{background:#0c1626;border:1px solid #243650;border-radius:10px;padding:9px 10px;min-width:0}.machine small{display:block;color:var(--muted);font-size:10px}.machine b{font-size:12px;overflow-wrap:anywhere}.history{max-height:235px;overflow:auto}.history-row{display:grid;grid-template-columns:36px 1fr auto auto;gap:9px;align-items:center;padding:9px 0;border-bottom:1px solid #23334b;font-size:12px}.pill{padding:4px 8px;border-radius:20px;font-size:10px;font-weight:800}.pill.cai{background:#4a202c;color:#ff9aaa}.pill.con{background:#153c33;color:#77e8bd}.pill.win{color:#66e9b7}.pill.loss{color:#ff8294}.notice{color:#9aabc4;font-size:11px;margin-top:13px;line-height:1.6}.bar{height:7px;border-radius:99px;background:#253650;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#35d99b,#48d8ff);width:0;transition:.3s}.empty{text-align:center;color:#71839f;padding:22px 0;font-size:12px}
+.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:16px}.panel{background:linear-gradient(145deg,#131e31ee,#0e1728f2);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 16px 45px #0003}.hero{grid-row:span 2;min-height:410px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:310px;height:310px;border-radius:50%;background:#3dd9ff0c;filter:blur(10px)}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.hero h2{font-size:25px;margin:8px 0 0}.choice{width:190px;height:190px;border-radius:50%;margin:25px 0 15px;display:grid;place-items:center;background:radial-gradient(circle at 35% 25%,#273e60,#101b30 65%);border:1px solid #426084;box-shadow:inset 0 0 35px #4ddcff19,0 0 45px #38cfff16;position:relative}.choice:after{content:"";position:absolute;inset:10px;border:1px dashed #4adfff66;border-radius:50%}.choice strong{font-size:39px;letter-spacing:1px}.choice small{display:block;color:var(--muted);font-size:12px;font-weight:600;letter-spacing:1px}.choice.cai{border-color:#ff7188;box-shadow:0 0 35px #ff647c22}.choice.con{border-color:#4cdbab;box-shadow:0 0 35px #38d99622}.choice.cai strong{color:#ff8294}.choice.con strong{color:#63e8b7}.sub{color:var(--muted);font-size:13px;max-width:390px}.actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:20px}.btn{border:0;border-radius:12px;padding:12px 17px;font-weight:800;cursor:pointer;color:#08111d;background:linear-gradient(135deg,#57e1ff,#8c9bff);transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}.btn.ghost{background:#1a2940;color:#d9e7ff;border:1px solid #344965}.btn.win{background:linear-gradient(135deg,#36d99a,#75efc3)}.btn.loss{background:linear-gradient(135deg,#ff617b,#ff9a85)}.section-title{font-size:14px;margin:0 0 14px;display:flex;align-items:center;justify-content:space-between}.section-title span{color:var(--muted);font-size:11px;font-weight:500}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:6px}.field input{width:100%;background:#0a1322;border:1px solid #2b3d59;border-radius:10px;padding:11px;color:var(--text);outline:none}.field input:focus,.field select:focus{border-color:var(--cyan)}.field select{width:100%;background:#0a1322;border:1px solid #2b3d59;border-radius:10px;padding:11px;color:var(--text);outline:none}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:15px}.stat{background:#0c1626;border:1px solid #243650;border-radius:13px;padding:12px}.stat small{display:block;color:var(--muted);font-size:11px}.stat b{font-size:19px;display:block;margin-top:3px}.green{color:var(--green)}.red{color:var(--red)}.gold{color:var(--gold)}.machine{display:grid;grid-template-columns:1fr 1fr;gap:8px}.machine div{background:#0c1626;border:1px solid #243650;border-radius:10px;padding:9px 10px;min-width:0}.machine small{display:block;color:var(--muted);font-size:10px}.machine b{font-size:12px;overflow-wrap:anywhere}.history{max-height:235px;overflow:auto}.history-row{display:grid;grid-template-columns:36px 1fr auto auto;gap:9px;align-items:center;padding:9px 0;border-bottom:1px solid #23334b;font-size:12px}.pill{padding:4px 8px;border-radius:20px;font-size:10px;font-weight:800}.pill.cai{background:#4a202c;color:#ff9aaa}.pill.con{background:#153c33;color:#77e8bd}.pill.tie{background:#49391b;color:#ffd47c}.pill.win{color:#66e9b7}.pill.loss{color:#ff8294}.notice{color:#9aabc4;font-size:11px;margin-top:13px;line-height:1.6}.bar{height:7px;border-radius:99px;background:#253650;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#35d99b,#48d8ff);width:0;transition:.3s}.empty{text-align:center;color:#71839f;padding:22px 0;font-size:12px}
 @media(max-width:780px){.grid{grid-template-columns:1fr}.hero{grid-row:auto;min-height:370px}.stats{grid-template-columns:repeat(2,1fr)}.top{align-items:flex-start}.status{font-size:10px}.wrap{padding:17px 12px 35px}}
 </style>
 </head>
@@ -23,11 +23,14 @@
   <main class="grid">
     <section class="panel hero">
       <div class="eyebrow">Tool Baccarat</div>
-      <h2>Gợi ý lượt hiện tại</h2>
+      <h2>Gợi ý cửa Baccarat</h2>
       <div class="choice" id="choice"><div><strong id="choiceText">---</strong><small id="choiceSub">ĐANG CHỜ LỰA CHỌN ĐẦU TIÊN</small></div></div>
-      <div class="sub" id="hint">Kết quả chỉ là lựa chọn tự động, không dự đoán được kết quả bàn chơi.</div>
+      <div class="sub" id="hint">Chọn cửa cược và nhập số tiền trước khi xác nhận đã đặt cược.</div>
       <div class="actions">
         <span class="pill con" id="autoStatus">● TỰ ĐỘNG HIỂN THỊ LỰA CHỌN</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="placeBtn" disabled>ĐẶT CƯỢC / TRỪ VỐN</button>
       </div>
       <div class="actions">
         <button class="btn win" id="winBtn" disabled>✓ Báo THẮNG</button>
@@ -37,10 +40,12 @@
     </section>
 
     <section class="panel">
-      <h3 class="section-title">Quản lý vốn <span>Không tự đặt cược</span></h3>
+      <h3 class="section-title">Quản lý vốn <span>Gợi ý vốn thận trọng</span></h3>
       <div class="fields">
         <div class="field"><label>Vốn ban đầu (VNĐ)</label><input id="capital" type="number" min="0" step="1000" value="500000"></div>
         <div class="field"><label>Mức cược mỗi lượt (VNĐ)</label><input id="stake" type="number" min="0" step="1000" value="10000"></div>
+        <div class="field"><label>Cửa bạn đặt cược</label><select id="betSide"><option value="BANKER">Banker (trả 0,95:1)</option><option value="PLAYER">Player (trả 1:1)</option></select></div>
+        <div class="field"><label>Tỷ lệ vốn gợi ý (%)</label><input id="stakePct" type="number" min="0.1" max="5" step="0.1" value="1"></div>
       </div>
       <div class="stats">
         <div class="stat"><small>Số dư hiện tại</small><b id="balance">500.000đ</b></div>
@@ -48,7 +53,9 @@
         <div class="stat"><small>Đã thắng</small><b class="green" id="wins">0</b></div>
         <div class="stat"><small>Đã thua</small><b class="red" id="losses">0</b></div>
       </div>
-      <div class="notice">Mức cược được giữ cố định theo ô nhập. Không tự tăng cược để gỡ lỗ; hãy dừng khi chạm giới hạn vốn đã đặt ra.</div>
+      <div class="notice" id="stakeAdvice">Gợi ý cược thận trọng: 1% số dư hiện tại. Đây chỉ là cách giới hạn mức rủi ro, không làm tăng xác suất thắng.</div>
+      <div class="actions" style="justify-content:flex-start"><button class="btn ghost" id="applyAdvice">Áp dụng mức cược gợi ý</button></div>
+      <div class="notice">Khi bấm “Đặt cược”, tiền cược sẽ được trừ khỏi số dư. Khi báo thắng, tool cộng lại tiền cược và tiền lãi theo tỷ lệ tham khảo; khi báo thua, tiền cược đã trừ sẽ mất. Bạn tự xác nhận kết quả theo bàn thật.</div>
       <div class="bar"><i id="capitalBar"></i></div>
     </section>
 
@@ -70,8 +77,8 @@
       <div class="stats">
         <div class="stat"><small>Tổng lượt</small><b id="total">0</b></div>
         <div class="stat"><small>Tỷ lệ thắng</small><b id="winRate">0%</b></div>
-        <div class="stat"><small>Cửa Cái</small><b id="caiCount">0</b></div>
-        <div class="stat"><small>Cửa Con</small><b id="conCount">0</b></div>
+        <div class="stat"><small>Banker</small><b id="caiCount">0</b></div>
+        <div class="stat"><small>Player</small><b id="conCount">0</b></div>
       </div>
       <div class="actions" style="justify-content:flex-start"><button class="btn ghost" id="resetBtn">↻ Reset phiên</button></div>
     </section>
@@ -85,88 +92,136 @@
 <script>
 (() => {
   const $ = id => document.getElementById(id);
-  let current = null, history = [], balance = 500000, startCapital = 500000, wins = 0, losses = 0, cai = 0, con = 0, round = 0;
-  const money = n => Math.round(n).toLocaleString('vi-VN') + 'đ';
-  const readInputs = () => {
-    startCapital = Math.max(0, Number($('capital').value) || 0);
-    const stake = Math.max(0, Number($('stake').value) || 0);
-    return stake;
-  };
+  let current=null, history=[], balance=500000, startCapital=500000;
+  let wins=0, losses=0, bankerCount=0, playerCount=0, round=0;
+  const money=n=>Math.round(n).toLocaleString('vi-VN')+'đ';
+  const stakeValue=()=>Math.max(0,Math.floor(Number($('stake').value)||0));
+  const pctValue=()=>Math.min(5,Math.max(0.1,Number($('stakePct').value)||1));
+
   function update(){
-    const profit = balance - startCapital, total = wins + losses, rate = total ? wins/total*100 : 0;
-    $('balance').textContent = money(balance);
-    $('profit').textContent = (profit > 0 ? '+' : '') + money(profit);
-    $('profit').className = profit >= 0 ? 'green' : 'red';
-    $('wins').textContent = wins; $('losses').textContent = losses;
-    $('total').textContent = total; $('winRate').textContent = rate.toFixed(1)+'%';
-    $('rate').textContent = rate.toFixed(1)+'% thắng';
-    $('caiCount').textContent = cai; $('conCount').textContent = con;
-    $('historyCount').textContent = history.length+' bản ghi';
-    $('capitalBar').style.width = startCapital > 0 ? Math.max(0,Math.min(100,balance/startCapital*100))+'%' : '0%';
-    $('capitalBar').style.background = balance >= startCapital ? 'linear-gradient(90deg,#35d99b,#48d8ff)' : '#ff647c';
+    const profit=balance-startCapital, total=wins+losses, rate=total?wins/total*100:0;
+    $('balance').textContent=money(balance);
+    $('profit').textContent=(profit>0?'+':'')+money(profit);
+    $('profit').className=profit>=0?'green':'red';
+    $('wins').textContent=wins; $('losses').textContent=losses;
+    $('total').textContent=total; $('winRate').textContent=rate.toFixed(1)+'%';
+    $('rate').textContent=rate.toFixed(1)+'% thắng';
+    $('caiCount').textContent=bankerCount; $('conCount').textContent=playerCount;
+    $('historyCount').textContent=history.length+' bản ghi';
+    $('capitalBar').style.width=startCapital>0?Math.max(0,Math.min(100,balance/startCapital*100))+'%':'0%';
+    $('capitalBar').style.background=balance>=startCapital?'linear-gradient(90deg,#35d99b,#48d8ff)':'#ff647c';
+    const recommended=Math.floor(balance*pctValue()/100);
+    $('stakeAdvice').textContent=`Mức cược tham khảo ${pctValue()}% số dư hiện tại: ${money(recommended)}. Ưu tiên mức thấp; không có mức cược nào bảo đảm thắng.`;
+    $('applyAdvice').disabled=balance<=0 || !!(current&&current.placed);
+  }
+  function secureUnit(){
+    if(window.crypto&&crypto.getRandomValues){const a=new Uint32Array(1);crypto.getRandomValues(a);return a[0]/4294967296;}
+    return Math.random();
   }
   function generateChoice(){
-    const side = Math.random() < .5 ? 'CÁI' : 'CON';
-    current = {side, stake:readInputs(), time:new Date()};
+    if(balance<=0){$('roundNote').textContent='Số dư đã hết. Hãy reset phiên nếu muốn bắt đầu lại.';return;}
+    const r=secureUnit();
+    // Gợi ý ngẫu nhiên giữa Banker và Player; đây không phải kết quả ván thật.
+    const side=r<0.5067?'BANKER':'PLAYER';
+    current={side,placed:false,stake:0,betSide:$('betSide').value,time:new Date()};
     round++;
-    $('choice').className = 'choice '+(side==='CÁI'?'cai':'con');
-    $('choiceText').textContent = side;
-    $('choiceSub').textContent = 'LƯỢT #'+round;
-    $('hint').textContent = 'Lựa chọn được tạo tự động theo xác suất 50/50 — không phải tín hiệu chắc thắng.';
-    $('roundNote').textContent = 'Mức cược ghi nhận: '+money(current.stake)+'. Chờ bạn cập nhật thắng hoặc thua.';
-    $('winBtn').disabled = false; $('lossBtn').disabled = false;
-    $('autoStatus').textContent = '● ĐANG CHỜ BẠN NHẬP KẾT QUẢ';
+    $('choice').className='choice '+(side==='BANKER'?'cai':'con');
+    $('choice').style.borderColor='';
+    $('choiceText').textContent=side;
+    $('choiceSub').textContent='GỢI Ý LƯỢT #'+round;
+    $('hint').textContent='Đây chỉ là gợi ý ngẫu nhiên để tham khảo. Hãy đối chiếu kết quả bàn thật.';
+    $('roundNote').textContent='Chọn cửa cược, nhập số tiền rồi bấm “Đặt cược / Trừ vốn”.';
+    $('placeBtn').disabled=false;
+    $('winBtn').disabled=true; $('lossBtn').disabled=true;
+    $('autoStatus').textContent='● CHỜ XÁC NHẬN ĐẶT CƯỢC';
+    update();
+  }
+  function placeBet(){
+    if(!current||current.placed)return;
+    const stake=stakeValue(), betSide=$('betSide').value;
+    if(stake<=0){$('roundNote').textContent='Nhập số tiền cược lớn hơn 0.';return;}
+    if(stake>balance){$('roundNote').textContent='Số tiền cược vượt quá số dư hiện tại.';return;}
+    current.stake=stake; current.betSide=betSide; current.placed=true;
+    balance-=stake;
+    $('placeBtn').disabled=true;
+    $('winBtn').disabled=false; $('lossBtn').disabled=false;
+    $('betSide').disabled=true; $('stake').disabled=true;
+    $('roundNote').textContent=`Đã ghi nhận cược ${money(stake)} vào ${betSide}. Tiền đã trừ khỏi số dư. Chờ nhập kết quả thật.`;
+    $('autoStatus').textContent='● ĐANG CHỜ KẾT QUẢ THỰC TẾ';
+    update();
   }
   function settle(result){
-    if(!current) return;
-    const stake = current.stake;
-    if(stake <= 0){ $('roundNote').textContent='Mức cược phải lớn hơn 0 để ghi nhận kết quả.'; return; }
-    if(result==='THẮNG'){ wins++; balance += stake; } else { losses++; balance -= stake; }
-    if(current.side==='CÁI') cai++; else con++;
-    history.unshift({round,side:current.side,result,stake,balance,time:current.time.toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit',second:'2-digit'})});
-    current=null; update(); renderHistory();
-    $('winBtn').disabled=true; $('lossBtn').disabled=true;
+    if(!current||!current.placed)return;
+    const stake=current.stake;
+    let returned=0, net=-stake;
+    if(result==='THẮNG'){
+      wins++;
+      const profit=stake*(current.betSide==='BANKER'?0.95:1);
+      returned=stake+profit;
+      balance+=returned;
+      net=profit;
+    }else{losses++;}
+    if(current.side==='BANKER')bankerCount++;else playerCount++;
+    history.unshift({
+      round,side:current.side,result,stake,betSide:current.betSide,net,balance,
+      time:current.time.toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit',second:'2-digit'})
+    });
+    current=null;
+    $('betSide').disabled=false; $('stake').disabled=false;
+    $('winBtn').disabled=true; $('lossBtn').disabled=true; $('placeBtn').disabled=true;
+    update();renderHistory();
     if(balance>0){
-      $('roundNote').textContent = 'Đã ghi nhận '+result.toLowerCase()+'. Hệ thống đang hiển thị lựa chọn kế tiếp…';
-      $('autoStatus').textContent = '● ĐANG TẠO LỰA CHỌN TIẾP THEO';
-      setTimeout(()=>{ if(!current && balance>0) generateChoice(); },650);
-    } else {
-      $('roundNote').textContent='Số dư đã hết. Phiên được khóa để tránh tiếp tục vượt vốn.';
+      $('roundNote').textContent=`Đã ghi nhận ${result.toLowerCase()}. Đang tạo gợi ý lượt kế tiếp…`;
+      $('autoStatus').textContent='● CHUẨN BỊ LƯỢT MỚI';
+      setTimeout(()=>{if(!current&&balance>0)generateChoice();},650);
+    }else{
+      $('roundNote').textContent='Số dư đã hết. Phiên đã tạm dừng.';
       $('autoStatus').textContent='● ĐÃ TẠM DỪNG';
     }
   }
   function renderHistory(){
     if(!history.length){$('history').innerHTML='<div class="empty">Chưa có lượt nào được ghi nhận.</div>';return;}
-    $('history').innerHTML=history.map(h=>`<div class="history-row"><b>#${h.round}</b><span><span class="pill ${h.side==='CÁI'?'cai':'con'}">${h.side}</span> <span class="pill ${h.result==='THẮNG'?'win':'loss'}">${h.result}</span></span><span>${money(h.stake)}</span><span>${h.time}</span></div>`).join('');
+    $('history').innerHTML=history.map(h=>`<div class="history-row"><b>#${h.round}</b><span><span class="pill ${h.side==='BANKER'?'cai':'con'}">${h.side}</span> <span class="pill ${h.result==='THẮNG'?'win':'loss'}">${h.result}</span><small style="display:block;color:#91a2bd">Cược ${h.betSide} · ${h.net>=0?'+':''}${money(h.net)}</small></span><span>${money(h.stake)}</span><span>${h.time}</span></div>`).join('');
   }
+  $('placeBtn').addEventListener('click',placeBet);
   $('winBtn').addEventListener('click',()=>settle('THẮNG'));
   $('lossBtn').addEventListener('click',()=>settle('THUA'));
-  $('capital').addEventListener('change',()=>{if(!history.length){balance=Math.max(0,Number($('capital').value)||0);update();}});
+  $('applyAdvice').addEventListener('click',()=>{
+    if(current&&current.placed)return;
+    $('stake').value=Math.floor(balance*pctValue()/100);
+    update();
+    $('roundNote').textContent='Đã điền mức cược tham khảo '+money(stakeValue())+'. Hãy kiểm tra rồi xác nhận đặt cược.';
+  });
+  $('stakePct').addEventListener('input',update);
+  $('capital').addEventListener('change',()=>{
+    if(!history.length&&!current?.placed){balance=Math.max(0,Number($('capital').value)||0);startCapital=balance;update();}
+  });
   $('resetBtn').addEventListener('click',()=>{
-    if(!confirm('Reset toàn bộ thống kê và lịch sử phiên này?')) return;
-    current=null; history=[]; wins=losses=cai=con=round=0;
-    balance=Math.max(0,Number($('capital').value)||0); startCapital=balance;
-    $('choice').className='choice';$('choiceText').textContent='---';$('choiceSub').textContent='ĐANG TẠO LỰA CHỌN';
-    $('hint').textContent='Kết quả chỉ là lựa chọn tự động, không dự đoán được kết quả bàn chơi.';
+    if(!confirm('Reset toàn bộ thống kê và vốn phiên này?'))return;
+    current=null;history=[];wins=losses=bankerCount=playerCount=round=0;
+    balance=Math.max(0,Number($('capital').value)||0);startCapital=balance;
+    $('betSide').disabled=false;$('stake').disabled=false;
+    $('choice').className='choice';$('choiceText').textContent='---';
+    $('choiceSub').textContent='ĐANG TẠO GỢI Ý';
+    $('hint').textContent='Chọn cửa cược và nhập số tiền trước khi xác nhận đã đặt cược.';
     $('roundNote').textContent='Phiên mới đã sẵn sàng.';
-    $('winBtn').disabled=true;$('lossBtn').disabled=true;$('autoStatus').textContent='● ĐANG TẠO LỰA CHỌN';
-    update();renderHistory();
-    generateChoice();
+    $('placeBtn').disabled=true;$('winBtn').disabled=true;$('lossBtn').disabled=true;
+    update();renderHistory();generateChoice();
   });
   function scan(){
-    const ua=navigator.userAgent||'', platform=navigator.userAgentData?.platform||navigator.platform||'Không rõ';
+    const ua=navigator.userAgent||'',platform=navigator.userAgentData?.platform||navigator.platform||'Không rõ';
     let browser='Trình duyệt khác';
     if(/Edg\//.test(ua))browser='Microsoft Edge';else if(/Chrome\//.test(ua)&&!/Edg\//.test(ua))browser='Google Chrome';else if(/Firefox\//.test(ua))browser='Mozilla Firefox';else if(/Safari\//.test(ua)&&!/Chrome\//.test(ua))browser='Safari';
-    $('os').textContent=platform+( /iPhone|iPad|iPod/.test(ua)?' · iOS':/Android/.test(ua)?' · Android':'');
+    $('os').textContent=platform+(/iPhone|iPad|iPod/.test(ua)?' · iOS':/Android/.test(ua)?' · Android':'');
     $('browser').textContent=browser;
     $('resolution').textContent=screen.width+' × '+screen.height+' · DPR '+(devicePixelRatio||1);
-    $('cpu').textContent=navigator.hardwareConcurrency ? navigator.hardwareConcurrency+' luồng' : 'Không được cung cấp';
-    $('ram').textContent=navigator.deviceMemory ? navigator.deviceMemory+' GB (ước lượng)' : 'Trình duyệt không hỗ trợ';
+    $('cpu').textContent=navigator.hardwareConcurrency?navigator.hardwareConcurrency+' luồng':'Không được cung cấp';
+    $('ram').textContent=navigator.deviceMemory?navigator.deviceMemory+' GB (ước lượng)':'Trình duyệt không hỗ trợ';
     $('locale').textContent=(navigator.language||'—')+' · '+(Intl.DateTimeFormat().resolvedOptions().timeZone||'—');
     $('scanStatus').textContent='Đã quét xong';
   }
-  balance=Number($('capital').value)||0;startCapital=balance;scan();update();
-  generateChoice();
+  balance=Number($('capital').value)||0;startCapital=balance;
+  scan();update();generateChoice();
 })();
 </script>
 </body>
