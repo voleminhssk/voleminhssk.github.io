@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ôn tập Lịch sử 11 | Trắc nghiệm</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--panel2:#18233c;--text:#edf3ff;--muted:#9eacc7;--line:#293754;--blue:#6ea8ff;--green:#38d9a9;--red:#ff7272;--gold:#ffd166}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1a2b50 0,#0b1020 58%);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
+header{max-width:1100px;margin:auto;padding:30px 22px 18px}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(27px,5vw,43px);line-height:1.12;margin:10px 0}.sub{color:var(--muted);margin:0;line-height:1.6}
+.wrap{max-width:1100px;margin:auto;padding:10px 22px 50px;display:grid;grid-template-columns:260px 1fr;gap:18px}
+.card{background:rgba(18,26,46,.94);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 50px #0003}
+aside{padding:20px;height:max-content;position:sticky;top:14px}.stat{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}.stat span{color:var(--muted)}
+.progress{height:8px;background:#26334e;border-radius:99px;overflow:hidden;margin:14px 0 20px}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--green));transition:.25s}
+.small{font-size:12px;color:var(--muted);line-height:1.55}.filters{display:grid;gap:8px;margin-top:18px}
+button,select{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 15px;font-weight:750;transition:.18s}
+.primary{background:linear-gradient(110deg,#5d94ff,#45d8c0);color:#081326}.secondary{background:#24324e;color:var(--text);border:1px solid #354765}.danger{background:#482a3b;color:#ffb2b2}.filters button{width:100%;text-align:left}
+main{padding:clamp(18px,3vw,30px);min-width:0}.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+.tag{display:inline-block;background:#203654;color:#a9cbff;padding:6px 10px;border-radius:99px;font-size:12px;font-weight:750}
+h2{font-size:clamp(19px,3vw,25px);line-height:1.4;margin:22px 0 20px}
+.options{display:grid;gap:11px}.option{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:var(--panel2);border:1px solid #30415f;color:var(--text);padding:15px;border-radius:14px;font-weight:500;line-height:1.5}
+.option:hover{border-color:var(--blue);transform:translateY(-1px)}.letter{flex:0 0 28px;height:28px;display:grid;place-items:center;border-radius:8px;background:#2b3d5d;color:#c5d9ff;font-weight:800}
+.option.selected{border-color:var(--blue);background:#1b3152}.option.correct{border-color:var(--green);background:#123b39}.option.wrong{border-color:var(--red);background:#432633}.option:disabled{cursor:default;transform:none}
+.feedback{margin-top:17px;padding:15px;border-radius:13px;line-height:1.6;display:none}.feedback.show{display:block}.feedback.good{background:#123b39;border:1px solid #267e70}.feedback.bad{background:#432633;border:1px solid #9d4b5a}
+.actions{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:22px}.actions .right{display:flex;gap:9px}
+.result{text-align:center;padding:28px 10px}.score{font-size:58px;font-weight:900;color:var(--green);margin:12px}.result h2{margin:8px}
+.review-item{padding:15px 0;border-bottom:1px solid var(--line);line-height:1.55}.review-item strong{display:block;margin-bottom:6px}.correct-text{color:var(--green)}.wrong-text{color:var(--red)}
+select{width:100%;padding:10px;background:#1b2943;color:var(--text);border:1px solid #354765;border-radius:10px}
+.hidden{display:none!important}
+@media(max-width:780px){.wrap{grid-template-columns:1fr}aside{position:static}.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 15px}.filters{grid-template-columns:1fr 1fr}.filters button{font-size:12px;text-align:center;padding:10px 7px}}
+@media(max-width:430px){header{padding:24px 16px 12px}.wrap{padding:8px 12px 30px}main{padding:17px}.filters{grid-template-columns:1fr 1fr}.actions button{flex:1}.actions .right{width:100%}.actions .right button{flex:1}}
+</style>
+</head>
+<body>
+<header>
+ <div class="eyebrow">Bộ đề tự luyện • Lịch sử</div>
+ <h1>Chinh phục kiến thức lịch sử</h1>
+ <p class="sub">Trắc nghiệm được biên soạn từ tài liệu “Kiến thức cơ bản”. Chọn đáp án, kiểm tra ngay và xem giải thích sau mỗi câu.</p>
+</header>
+<div class="wrap">
+ <aside class="card">
+  <div class="stats-grid">
+   <div class="stat"><span>Câu đã làm</span><b id="done">0/40</b></div>
+   <div class="stat"><span>Trả lời đúng</span><b id="right">0</b></div>
+   <div class="stat"><span>Độ chính xác</span><b id="accuracy">—</b></div>
+   <div class="stat"><span>Điểm hiện tại</span><b id="score">0</b></div>
+  </div>
+  <div class="progress"><div class="bar" id="bar"></div></div>
+  <p class="small">Chọn chủ đề để luyện tập riêng hoặc làm toàn bộ đề. Kết quả được tính ngay trên thiết bị.</p>
+  <div class="filters">
+   <button class="secondary" onclick="setTopic('Tất cả')">✦ Tất cả câu hỏi</button>
+   <button class="secondary" onclick="setTopic('ASEAN')">ASEAN & Cộng đồng</button>
+   <button class="secondary" onclick="setTopic('Cách mạng tháng Tám')">Cách mạng tháng Tám</button>
+   <button class="secondary" onclick="setTopic('Kháng chiến chống Pháp')">Kháng chiến chống Pháp</button>
+   <button class="secondary" onclick="setTopic('Kháng chiến chống Mỹ')">Kháng chiến chống Mỹ</button>
+   <button class="secondary" onclick="setTopic('Bảo vệ Tổ quốc')">Bảo vệ Tổ quốc</button>
+  </div>
+  <div style="margin-top:17px"><label class="small" for="mode">Cách làm bài</label><select id="mode" onchange="changeMode()"><option value="instant">Kiểm tra sau mỗi câu</option><option value="end">Làm hết rồi chấm điểm</option></select></div>
+  <button class="secondary" style="width:100%;margin-top:12px" onclick="restart()">↻ Làm lại chủ đề</button>
+ </aside>
+ <main class="card">
+  <section id="quiz">
+   <div class="topline"><span class="tag" id="topic">ASEAN</span><span id="counter">Câu 1 / 40</span></div>
+   <h2 id="question">Đang tải câu hỏi...</h2>
+   <div class="options" id="options"></div>
+   <div class="feedback" id="feedback"></div>
+   <div class="actions">
+    <button class="secondary" onclick="previousQuestion()" id="prev">← Câu trước</button>
+    <div class="right"><button class="secondary" onclick="skipQuestion()">Bỏ qua</button><button class="primary" onclick="nextQuestion()" id="next">Câu tiếp theo →</button></div>
+   </div>
+  </section>
+  <section id="result" class="result hidden"></section>
+  <section id="review" class="hidden"></section>
+ </main>
+</div>
+<script>
+const bank = [
+{t:"ASEAN",q:"ASEAN được thành lập vào năm nào?",o:["1961","1963","1967","1975"],a:2,e:"ASEAN được thành lập năm 1967 tại Băng Cốc (Thái Lan)."},
+{t:"ASEAN",q:"ASEAN được thành lập tại địa điểm nào?",o:["Gia-các-ta (In-đô-nê-xi-a)","Băng Cốc (Thái Lan)","Ma-ni-la (Phi-líp-pin)","Xin-ga-po"],a:1,e:"Tài liệu xác định địa điểm thành lập ASEAN là Băng Cốc, Thái Lan."},
+{t:"ASEAN",q:"Năm nước sáng lập ASEAN gồm những nước nào?",o:["Thái Lan, Phi-líp-pin, In-đô-nê-xi-a, Ma-lai-xi-a, Xin-ga-po","Việt Nam, Lào, Cam-pu-chia, Thái Lan, Xin-ga-po","Thái Lan, Bru-nây, Việt Nam, Phi-líp-pin, Lào","In-đô-nê-xi-a, Việt Nam, Ma-lai-xi-a, Mi-an-ma, Lào"],a:0,e:"Năm nước sáng lập là Thái Lan, Phi-líp-pin, In-đô-nê-xi-a, Ma-lai-xi-a và Xin-ga-po."},
+{t:"ASEAN",q:"Một trong những bối cảnh thúc đẩy sự ra đời của ASEAN là gì?",o:["Xu thế khu vực hóa","Chiến tranh thế giới thứ nhất","Sự tan rã của Liên Xô","Phong trào cải cách ở châu Âu"],a:0,e:"Tài liệu nêu xu thế khu vực hóa, nhu cầu hợp tác phát triển và hạn chế ảnh hưởng các nước lớn."},
+{t:"ASEAN",q:"Việt Nam gia nhập ASEAN vào năm nào?",o:["1984","1995","1997","1999"],a:1,e:"Việt Nam gia nhập ASEAN năm 1995, trở thành thành viên thứ 7."},
+{t:"ASEAN",q:"Lào và Mi-an-ma gia nhập ASEAN vào năm nào?",o:["1995","1996","1997","1999"],a:2,e:"Năm 1997, Lào và Mi-an-ma gia nhập, đưa ASEAN lên 9 thành viên."},
+{t:"ASEAN",q:"Cam-pu-chia gia nhập ASEAN vào năm nào theo tài liệu?",o:["1984","1995","1997","1999"],a:3,e:"Cam-pu-chia gia nhập năm 1999, đưa ASEAN lên 10 thành viên."},
+{t:"ASEAN",q:"Theo tài liệu, Timor gia nhập ASEAN vào năm nào?",o:["2015","2020","2023","2025"],a:3,e:"Tài liệu ghi ASEAN 11: Timor (2025)."},
+{t:"ASEAN",q:"Cộng đồng ASEAN chính thức được thành lập vào năm nào?",o:["2007","2009","2015","2020"],a:2,e:"Cộng đồng ASEAN chính thức thành lập năm 2015."},
+{t:"ASEAN",q:"Cơ sở pháp lí của việc xây dựng Cộng đồng ASEAN là văn kiện nào?",o:["Hiến chương ASEAN 2007","Hiệp định Giơ-ne-vơ 1954","Hiệp định Pa-ri 1973","Hiến chương Liên hợp quốc 1945"],a:0,e:"Hiến chương ASEAN năm 2007 là cơ sở pháp lí được nêu trong tài liệu."},
+{t:"ASEAN",q:"Cộng đồng ASEAN được xây dựng trên bao nhiêu trụ cột?",o:["Hai","Ba","Bốn","Năm"],a:1,e:"Ba trụ cột gồm chính trị - an ninh, kinh tế và văn hóa - xã hội."},
+{t:"ASEAN",q:"Trụ cột APSC của Cộng đồng ASEAN là gì?",o:["Cộng đồng Kinh tế ASEAN","Cộng đồng Văn hóa - Xã hội ASEAN","Cộng đồng Chính trị - An ninh ASEAN","Cộng đồng Giáo dục ASEAN"],a:2,e:"APSC là Cộng đồng Chính trị - An ninh ASEAN, hướng tới hòa bình và an ninh."},
+{t:"ASEAN",q:"AEC là tên viết tắt của trụ cột nào?",o:["Chính trị - an ninh","Kinh tế","Văn hóa - xã hội","Quốc phòng"],a:1,e:"AEC là Cộng đồng Kinh tế ASEAN."},
+{t:"ASEAN",q:"ASCC tập trung vào lĩnh vực nào?",o:["Văn hóa - xã hội","Quân sự","Tài chính quốc tế","An ninh hàng hải"],a:0,e:"ASCC là Cộng đồng Văn hóa - Xã hội ASEAN."},
+{t:"Cách mạng tháng Tám",q:"Ngày 15/8/1945, sự kiện quốc tế nào tạo thời cơ thuận lợi cho cách mạng Việt Nam?",o:["Pháp đầu hàng Đức","Nhật đầu hàng Đồng minh","Chiến tranh Triều Tiên kết thúc","Mỹ rút khỏi Đông Dương"],a:1,e:"Ngày 15/8/1945, Nhật đầu hàng Đồng minh, Chiến tranh thế giới thứ hai kết thúc."},
+{t:"Cách mạng tháng Tám",q:"Hội nghị Pốt-xđam (tháng 7/1945) phân công nhiệm vụ gì?",o:["Chia lại Đông Dương","Giải giáp quân Nhật","Thành lập ASEAN","Tổ chức tổng tuyển cử ở Việt Nam"],a:1,e:"Hội nghị Pốt-xđam phân công nhiệm vụ giải giáp quân Nhật."},
+{t:"Cách mạng tháng Tám",q:"Ngày 13/8/1945, Trung ương Đảng và Tổng bộ Việt Minh quyết định thành lập cơ quan nào?",o:["Ủy ban khởi nghĩa","Chính phủ liên hiệp","Quốc hội","Ủy ban hành chính Nam Bộ"],a:0,e:"Ngày 13/8/1945, quyết định thành lập Ủy ban khởi nghĩa và ban bố Quân lệnh số 1."},
+{t:"Cách mạng tháng Tám",q:"Hội nghị toàn quốc của Đảng họp tại Tân Trào vào ngày nào?",o:["13–14/8/1945","14–15/8/1945","16–17/8/1945","19–20/8/1945"],a:1,e:"Hội nghị toàn quốc của Đảng họp ngày 14–15/8/1945."},
+{t:"Cách mạng tháng Tám",q:"Đại hội Quốc dân Tân Trào diễn ra vào ngày nào?",o:["13–14/8/1945","14–15/8/1945","16–17/8/1945","23–24/8/1945"],a:2,e:"Đại hội Quốc dân Tân Trào diễn ra ngày 16–17/8/1945."},
+{t:"Cách mạng tháng Tám",q:"Ngày 19/8/1945, nhân dân giành chính quyền thắng lợi ở đâu?",o:["Huế","Sài Gòn","Hà Nội","Thái Nguyên"],a:2,e:"Ngày 19/8/1945, Hà Nội giành chính quyền."},
+{t:"Cách mạng tháng Tám",q:"Ngày 23/8/1945, chính quyền về tay nhân dân ở đâu?",o:["Huế","Hà Nội","Sài Gòn","Hà Tiên"],a:0,e:"Ngày 23/8/1945, Huế giành chính quyền."},
+{t:"Cách mạng tháng Tám",q:"Ngày 25/8/1945, chính quyền được giành ở đâu?",o:["Hà Nội","Huế","Sài Gòn","Bắc Giang"],a:2,e:"Ngày 25/8/1945, Sài Gòn giành chính quyền."},
+{t:"Cách mạng tháng Tám",q:"Ngày 30/8/1945 gắn với sự kiện nào?",o:["Nhật đầu hàng Đồng minh","Vua Bảo Đại thoái vị","Tuyên ngôn Độc lập được công bố","Hội nghị Pốt-xđam"],a:1,e:"Ngày 30/8/1945, vua Bảo Đại thoái vị, chế độ phong kiến sụp đổ."},
+{t:"Cách mạng tháng Tám",q:"Ngày 2/9/1945 gắn với sự kiện lịch sử nào?",o:["Tổng khởi nghĩa ở Hà Nội","Thành lập ASEAN","Tuyên ngôn Độc lập, nước Việt Nam Dân chủ Cộng hòa ra đời","Kí Hiệp định Sơ bộ"],a:2,e:"Ngày 2/9/1945, Tuyên ngôn Độc lập được công bố, nước Việt Nam Dân chủ Cộng hòa ra đời."},
+{t:"Cách mạng tháng Tám",q:"Nguyên nhân chủ quan có tính quyết định đối với thắng lợi Cách mạng tháng Tám là gì?",o:["Sự giúp đỡ trực tiếp của quân Đồng minh","Đường lối lãnh đạo đúng đắn, sáng tạo của Đảng","Nhật đảo chính Pháp","Sự tan rã của hệ thống thuộc địa"],a:1,e:"Tài liệu xác định sự lãnh đạo đúng đắn, sáng tạo của Đảng là nguyên nhân quyết định."},
+{t:"Kháng chiến chống Pháp",q:"Thực dân Pháp chính thức quay trở lại xâm lược Nam Bộ vào thời điểm nào?",o:["2/9/1945","Đêm 22 rạng sáng 23/9/1945","6/3/1946","19/12/1946"],a:1,e:"Đêm 22 rạng sáng 23/9/1945, Pháp đánh úp trụ sở hành chính Nam Bộ."},
+{t:"Kháng chiến chống Pháp",q:"Đường lối kháng chiến chống Pháp của ta là gì?",o:["Đánh nhanh thắng nhanh","Toàn dân, toàn diện, trường kì, tự lực cánh sinh và tranh thủ quốc tế","Chỉ đấu tranh ngoại giao","Dựa hoàn toàn vào viện trợ nước ngoài"],a:1,e:"Đường lối gồm toàn dân, toàn diện, trường kì, tự lực cánh sinh, tranh thủ sự ủng hộ quốc tế."},
+{t:"Kháng chiến chống Pháp",q:"Ngày 19/12/1946 gắn với sự kiện nào?",o:["Toàn quốc kháng chiến bùng nổ","Chiến dịch Biên giới kết thúc","Chiến thắng Điện Biên Phủ","Kí Hiệp định Giơ-ne-vơ"],a:0,e:"Ngày 18/12/1946, Pháp gửi tối hậu thư; ngày 19/12/1946, toàn quốc kháng chiến bùng nổ."},
+{t:"Kháng chiến chống Pháp",q:"Chiến dịch Việt Bắc thu – đông diễn ra vào năm nào?",o:["1945","1946","1947","1950"],a:2,e:"Chiến dịch Việt Bắc thu – đông diễn ra từ tháng 10 đến tháng 12/1947 (tài liệu ghi tháng 7/10 đến 19/12)."},
+{t:"Kháng chiến chống Pháp",q:"Chiến dịch nào là chiến dịch phản công lớn đầu tiên của quân ta?",o:["Điện Biên Phủ","Việt Bắc thu – đông 1947","Biên giới thu – đông 1950","Tây Bắc 1952"],a:1,e:"Chiến dịch Việt Bắc thu – đông 1947 là chiến dịch phản công lớn đầu tiên."},
+{t:"Kháng chiến chống Pháp",q:"Chiến dịch Biên giới thu – đông 1950 có ý nghĩa nổi bật nào?",o:["Mở đầu phong trào Đồng khởi","Giúp ta giành thế chủ động trên chiến trường Bắc Bộ","Buộc Mỹ kí Hiệp định Pa-ri","Kết thúc chiến tranh ở Đông Dương"],a:1,e:"Chiến dịch giúp ta giành thế chủ động trên chiến trường Bắc Bộ."},
+{t:"Kháng chiến chống Pháp",q:"Kế hoạch Na-va của Pháp đặt mục tiêu kết thúc chiến tranh trong thời gian nào?",o:["6 tháng","12 tháng","18 tháng","24 tháng"],a:2,e:"Pháp thực hiện Kế hoạch Na-va trong 18 tháng, hi vọng kết thúc chiến tranh trong danh dự."},
+{t:"Kháng chiến chống Pháp",q:"Chiến thắng Điện Biên Phủ diễn ra trong khoảng thời gian nào theo tài liệu?",o:["Tháng 3 đến tháng 5/1954","Tháng 8 đến tháng 10/1950","Tháng 1 đến tháng 3/1947","Tháng 12/1953 đến tháng 2/1954"],a:0,e:"Chiến dịch Điện Biên Phủ diễn ra từ tháng 3 đến tháng 5/1954."},
+{t:"Kháng chiến chống Pháp",q:"Hiệp định nào kết thúc cuộc kháng chiến chống thực dân Pháp?",o:["Hiệp định Sơ bộ","Hiệp định Pa-ri","Hiệp định Giơ-ne-vơ","Hiệp định Pốt-xđam"],a:2,e:"Hiệp định Giơ-ne-vơ kết thúc cuộc kháng chiến chống Pháp."},
+{t:"Kháng chiến chống Mỹ",q:"Sau Hiệp định Giơ-ne-vơ năm 1954, miền Bắc Việt Nam có nhiệm vụ gì?",o:["Tiếp tục cách mạng dân tộc dân chủ nhân dân","Tiến lên xây dựng chủ nghĩa xã hội","Trở thành thuộc địa kiểu mới","Gia nhập ASEAN"],a:1,e:"Miền Bắc hoàn toàn giải phóng và tiến lên chủ nghĩa xã hội."},
+{t:"Kháng chiến chống Mỹ",q:"Phong trào Đồng khởi tiêu biểu diễn ra ở đâu?",o:["Bến Tre","Điện Biên","Hà Nội","Huế"],a:0,e:"Phong trào Đồng khởi nổ ra ở nhiều nơi, tiêu biểu là Bến Tre."},
+{t:"Kháng chiến chống Mỹ",q:"Mặt trận Dân tộc giải phóng miền Nam Việt Nam ra đời vào năm nào?",o:["1954","1959","1960","1965"],a:2,e:"Mặt trận Dân tộc giải phóng miền Nam Việt Nam ra đời năm 1960."},
+{t:"Kháng chiến chống Mỹ",q:"Chiến tranh đặc biệt của Mỹ sử dụng lực lượng chủ yếu nào?",o:["Quân đội Mỹ trực tiếp là chủ yếu","Quân đội Sài Gòn, có vũ khí và cố vấn Mỹ chỉ huy","Quân đội Đồng minh là chủ yếu","Quân đội Pháp"],a:1,e:"Theo tài liệu, chiến tranh đặc biệt là quân Sài Gòn kết hợp vũ khí Mỹ và cố vấn Mỹ chỉ huy."},
+{t:"Kháng chiến chống Mỹ",q:"“Ấp chiến lược” là quốc sách thuộc chiến lược chiến tranh nào của Mỹ?",o:["Chiến tranh đặc biệt","Chiến tranh cục bộ","Việt Nam hóa chiến tranh","Chiến tranh phá hoại"],a:0,e:"Ấp chiến lược là quốc sách trong chiến tranh đặc biệt."},
+{t:"Kháng chiến chống Mỹ",q:"Chiến thắng Vạn Tường (1965) chứng tỏ điều gì?",o:["Ta có khả năng đương đầu với quân viễn chinh Mỹ","Chiến tranh kết thúc hoàn toàn","Mỹ đã rút hết quân khỏi Việt Nam","Miền Nam được giải phóng"],a:0,e:"Chiến thắng Vạn Tường khẳng định khả năng đánh bại chiến tranh cục bộ, đương đầu với quân viễn chinh Mỹ."},
+{t:"Kháng chiến chống Mỹ",q:"Tổng tiến công và nổi dậy Mậu Thân diễn ra vào năm nào?",o:["1960","1965","1968","1972"],a:2,e:"Tổng tiến công và nổi dậy Mậu Thân diễn ra năm 1968."},
+{t:"Kháng chiến chống Mỹ",q:"Hiệp định Pa-ri về Việt Nam được kí kết vào năm nào?",o:["1968","1972","1973","1975"],a:2,e:"Hiệp định Pa-ri được kí năm 1973, chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam."},
+{t:"Kháng chiến chống Mỹ",q:"Thắng lợi của cuộc Tổng tiến công và nổi dậy Xuân 1975 dẫn đến kết quả nào?",o:["Thành lập ASEAN","Giải phóng miền Nam, thống nhất đất nước","Kết thúc kháng chiến chống Pháp","Thành lập Mặt trận Liên Việt"],a:1,e:"Thắng lợi Xuân 1975 giải phóng miền Nam, thống nhất đất nước."},
+{t:"Bảo vệ Tổ quốc",q:"Cuộc chiến đấu bảo vệ biên giới phía Bắc diễn ra vào tháng nào năm 1979?",o:["Tháng 1","Tháng 2","Tháng 3","Tháng 4"],a:1,e:"Tháng 2/1979, Trung Quốc tấn công 6 tỉnh biên giới phía Bắc."},
+{t:"Bảo vệ Tổ quốc",q:"Ngày 5/3/1979 gắn với sự kiện nào?",o:["Trung Quốc tuyên bố rút quân","Kí Hiệp định Pa-ri","Thành lập ASEAN","Giải phóng Sài Gòn"],a:0,e:"Tài liệu ghi ngày 5/3/1979, Trung Quốc rút quân."},
+{t:"Bảo vệ Tổ quốc",q:"Theo tài liệu, sáu tỉnh biên giới phía Bắc gồm nhóm nào?",o:["Quảng Ninh, Lạng Sơn, Cao Bằng, Hà Giang, Lào Cai, Lai Châu","An Giang, Tây Ninh, Đồng Nai, Hà Tiên, Kiên Giang, Cà Mau","Hà Nội, Hải Phòng, Nam Định, Ninh Bình, Thanh Hóa, Nghệ An","Đà Nẵng, Quảng Nam, Quảng Ngãi, Bình Định, Phú Yên, Khánh Hòa"],a:0,e:"Sáu tỉnh được liệt kê: Quảng Ninh, Lạng Sơn, Cao Bằng, Hà Giang, Lào Cai và Lai Châu."},
+{t:"Bảo vệ Tổ quốc",q:"Biện pháp đấu tranh bảo vệ chủ quyền biển, đảo được tài liệu nhấn mạnh là gì?",o:["Chỉ sử dụng biện pháp quân sự","Kiên quyết, kiên trì, hòa bình","Từ bỏ các hoạt động pháp lí","Không hợp tác quốc tế"],a:1,e:"Tài liệu nhấn mạnh biện pháp kiên quyết, kiên trì và hòa bình."},
+{t:"Bảo vệ Tổ quốc",q:"Một bài học lịch sử được rút ra từ các cuộc kháng chiến bảo vệ Tổ quốc là gì?",o:["Tách rời sức mạnh dân tộc với sức mạnh thời đại","Củng cố, tăng cường khối đại đoàn kết","Chỉ dựa vào sức mạnh bên ngoài","Không phát huy chiến tranh nhân dân"],a:1,e:"Các bài học gồm phát huy lòng yêu nước, củng cố đại đoàn kết, kết hợp sức mạnh dân tộc và thời đại, phát huy quốc phòng toàn dân."}
+];
+let topic='Tất cả', questions=[...bank], index=0, answers={}, checked={}, mode='instant', finished=false;
+const $=id=>document.getElementById(id);
+function setTopic(t){topic=t;questions=t==='Tất cả'?[...bank]:bank.filter(x=>x.t===t);restart();}
+function changeMode(){mode=$('mode').value;render();}
+function restart(){index=0;answers={};checked={};finished=false;$('result').classList.add('hidden');$('review').classList.add('hidden');$('quiz').classList.remove('hidden');render();}
+function render(){
+ if(!questions.length)return;
+ if(index>=questions.length)index=questions.length-1;
+ const q=questions[index];$('topic').textContent=q.t;$('counter').textContent=`Câu ${index+1} / ${questions.length}`;$('question').textContent=q.q;
+ $('options').innerHTML='';q.o.forEach((v,i)=>{let b=document.createElement('button');b.className='option';if(answers[index]===i)b.classList.add('selected');if(checked[index]&&i===q.a)b.classList.add('correct');if(checked[index]&&answers[index]===i&&i!==q.a)b.classList.add('wrong');b.disabled=!!checked[index]||finished;b.innerHTML=`<span class="letter">${'ABCD'[i]}</span><span>${v}</span>`;b.onclick=()=>choose(i);$('options').appendChild(b)});
+ const fb=$('feedback');fb.className='feedback';fb.innerHTML='';
+ if(checked[index]){fb.classList.add('show',answers[index]===q.a?'good':'bad');fb.innerHTML=`<b>${answers[index]===q.a?'✓ Chính xác!':'✕ Chưa chính xác.'}</b><br>${q.e}`}
+ $('prev').disabled=index===0;$('prev').style.opacity=index===0?.45:1;
+ $('next').textContent=index===questions.length-1?(mode==='end'?'Nộp bài':'Xem kết quả'):'Câu tiếp theo →';
+ updateStats();
+}
+function choose(i){if(checked[index]||finished)return;answers[index]=i;if(mode==='instant'){checked[index]=true;}render();}
+function nextQuestion(){if(index===questions.length-1){if(mode==='end'&&!finished){finish();return;}showResult();return;}index++;render();}
+function previousQuestion(){if(index>0){index--;render();}}
+function skipQuestion(){if(index<questions.length-1){index++;render();}else showResult();}
+function updateStats(){let done=Object.keys(checked).length;let right=Object.keys(checked).filter(k=>answers[k]===questions[+k].a).length;$('done').textContent=`${done}/${questions.length}`;$('right').textContent=right;$('accuracy').textContent=done?Math.round(right/done*100)+'%':'—';$('score').textContent=done?Math.round(right/questions.length*10*10)/10+'/10':'0';$('bar').style.width=(done/questions.length*100)+'%';}
+function finish(){questions.forEach((q,i)=>{if(answers[i]!==undefined)checked[i]=true;});finished=true;showResult();}
+function showResult(){let right=questions.filter((q,i)=>answers[i]===q.a).length;let attempted=Object.keys(answers).length;let percent=Math.round(right/questions.length*100);$('quiz').classList.add('hidden');$('result').classList.remove('hidden');$('review').classList.remove('hidden');$('result').innerHTML=`<div class="tag">HOÀN THÀNH BÀI LUYỆN</div><div class="score">${right}/${questions.length}</div><h2>${percent>=80?'Rất tốt!':percent>=60?'Khá tốt!':'Cố gắng thêm nhé!'}</h2><p class="sub">Bạn trả lời đúng ${right} câu, đã chọn đáp án ${attempted}/${questions.length} câu. Tỉ lệ chính xác: ${percent}%.</p><button class="primary" onclick="restart()">Làm lại bài</button> <button class="secondary" onclick="setTopic('Tất cả')">Luyện toàn bộ</button>`;
+ $('review').innerHTML='<h2>Đáp án và giải thích</h2>'+questions.map((q,i)=>`<div class="review-item"><strong>${i+1}. ${q.q}</strong><div class="${answers[i]===q.a?'correct-text':'wrong-text'}">Bạn chọn: ${answers[i]===undefined?'Chưa trả lời':'ABCD'[answers[i]]+'. '+q.o[answers[i]]} ${answers[i]===q.a?'✓':'✕'}</div><div class="correct-text">Đáp án đúng: ${'ABCD'[q.a]}. ${q.o[q.a]}</div><div class="small">${q.e}</div></div>`).join('');
+ updateStats();}
+render();
+</script>
+</body>
+</html>
