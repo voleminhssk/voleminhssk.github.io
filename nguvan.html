@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>Ôn Thi Ngữ Văn 12 | Kho Dàn Ý</title>
+<style>
+:root{--bg:#0b1120;--panel:#121c2e;--panel2:#17243a;--text:#edf3ff;--muted:#9eacc3;--line:#263650;--blue:#70a7ff;--cyan:#64dfd0;--gold:#ffd27a;--green:#70d6a2;--shadow:0 18px 50px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1b3150 0,transparent 36%),var(--bg);color:var(--text);font:15px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+button,input{font:inherit}.shell{max-width:1440px;margin:auto;display:grid;grid-template-columns:285px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:24px 18px;background:#0d1728eF;border-right:1px solid var(--line)}
+.brand{display:flex;gap:12px;align-items:center;margin-bottom:22px}.logo{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#4388ff,#4ed9c5);font-size:23px;color:#071322;font-weight:900}.brand strong{display:block;font-size:16px}.brand small{color:var(--muted)}
+.search{width:100%;padding:11px 13px;border-radius:12px;border:1px solid var(--line);background:#101d30;color:var(--text);outline:none}.search:focus{border-color:var(--blue);box-shadow:0 0 0 3px #70a7ff22}
+.nav-label{margin:22px 8px 8px;color:#71839f;font-size:11px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}.nav a{display:flex;gap:10px;align-items:center;padding:9px 11px;margin:3px 0;border-radius:10px;color:#b8c6dc;text-decoration:none;font-size:13px}.nav a:hover,.nav a.active{background:#203653;color:white}.nav a span{width:20px;text-align:center}
+.progress-card{margin-top:24px;padding:14px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#172943,#111c2d)}.progress-row{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}.bar{height:7px;background:#293a53;border-radius:9px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:.25s}
+main{padding:34px clamp(18px,4vw,58px) 70px;min-width:0}.hero{padding:34px;border:1px solid #314765;border-radius:22px;background:linear-gradient(120deg,#1b3454dd,#142438dd);box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"文";position:absolute;right:25px;top:-45px;font-family:serif;font-size:220px;color:#ffffff09;pointer-events:none}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:1.6px;font-size:11px;text-transform:uppercase}.hero h1{font-size:clamp(28px,4vw,46px);line-height:1.16;margin:10px 0}.hero p{max-width:720px;color:#b9c8dc;margin:12px 0 20px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid #45617f;border-radius:30px;padding:5px 11px;color:#d8e7ff;font-size:12px;background:#ffffff08}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 34px}.stat{padding:17px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}.stat b{font-size:25px;display:block}.stat small{color:var(--muted)}
+.section{margin:34px 0;scroll-margin-top:20px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:15px}.section h2{font-size:24px;margin:0}.section-head p{color:var(--muted);margin:4px 0 0;font-size:13px}.tag{font-size:11px;color:var(--cyan);border:1px solid #32665f;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;margin:12px 0;overflow:hidden}.card summary{cursor:pointer;list-style:none;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;font-weight:750}.card summary::-webkit-details-marker{display:none}.card summary:after{content:"＋";color:var(--cyan);font-size:20px}.card[open] summary:after{content:"−"}.card summary:hover{background:#ffffff06}.card-content{padding:0 20px 20px;border-top:1px solid var(--line);color:#d1dced}.card-content h3{font-size:16px;color:#fff;margin:18px 0 7px}.card-content h4{font-size:14px;color:var(--gold);margin:14px 0 5px}.card-content ul,.card-content ol{padding-left:22px;margin:7px 0}.card-content li{margin:4px 0}.note{padding:12px 14px;border-left:3px solid var(--cyan);background:#17313a88;border-radius:0 10px 10px 0;margin:12px 0}.warn{border-left-color:var(--gold);background:#382d1880}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:#9fc2ff;background:#1a2a40}td{color:#d4deed}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.mini{padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:15px}.mini h3{margin:0 0 8px;font-size:16px}.mini p,.mini li{color:#c3d0e2;font-size:13px}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:9px}.check{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;background:var(--panel);border:1px solid var(--line);border-radius:11px;color:#d5e0f0;font-size:13px}.check input{accent-color:#64dfd0;margin-top:5px;transform:scale(1.1)}.check.done{opacity:.6;text-decoration:line-through}
+.topline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}.topline button,.action{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:8px 12px;border-radius:10px;cursor:pointer}.topline button:hover,.action:hover{border-color:var(--blue)}
+.hidden{display:none!important}.empty{padding:25px;text-align:center;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-top:20px;margin-top:50px;color:#7f90aa;font-size:12px}
+@media(max-width:850px){.shell{display:block}aside{position:relative;height:auto;padding:14px 16px;border-right:0;border-bottom:1px solid var(--line)}.brand{margin-bottom:12px}.nav{display:flex;overflow:auto;gap:5px;padding:7px 0}.nav-label,.progress-card{display:none}.nav a{white-space:nowrap;margin:0}.nav a span{display:none}main{padding:20px 15px 50px}.hero{padding:24px}.hero:after{font-size:130px}.stats{gap:8px}.stat{padding:12px}.stat b{font-size:20px}}
+@media(max-width:560px){.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}.two,.checklist{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.card summary{padding:14px}.card-content{padding:0 15px 16px}table{display:block;overflow-x:auto;white-space:normal}.hero h1{font-size:30px}}
+@media print{body{background:white;color:#111}.shell{display:block}aside,.topline,.search,.progress-card{display:none!important}main{padding:0}.hero,.card,.mini,.stat{background:white;color:#111;border:1px solid #bbb;box-shadow:none;break-inside:avoid}.hero p,.card-content,.card-content li,.mini p,.mini li,td{color:#222}.card{break-inside:avoid}.card summary:after{display:none}details:not([open]) .card-content{display:block}footer{color:#555}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside>
+  <div class="brand"><div class="logo">文</div><div><strong>VĂN 12 • ÔN THI THPT</strong><small>Kho dàn ý & kiến thức trọng tâm</small></div></div>
+  <input id="search" class="search" placeholder="⌕  Tìm dàn ý, dạng bài..." aria-label="Tìm kiếm nội dung">
+  <div class="nav-label">Nội dung ôn tập</div>
+  <nav class="nav">
+    <a href="#cautruc" class="active"><span>◈</span>Cấu trúc đề</a>
+    <a href="#doc-hieu"><span>01</span>Đọc hiểu</a>
+    <a href="#xa-hoi-200"><span>02</span>Nghị luận xã hội 200 chữ</a>
+    <a href="#xa-hoi-600"><span>03</span>Nghị luận xã hội 600 chữ</a>
+    <a href="#van-hoc"><span>04</span>Nghị luận văn học</a>
+    <a href="#doan-van"><span>05</span>Đoạn văn văn học</a>
+    <a href="#dac-biet"><span>06</span>Dạng bài đặc biệt</a>
+    <a href="#kien-thuc"><span>07</span>Kiến thức nền</a>
+    <a href="#thoigian"><span>08</span>Phân bổ thời gian</a>
+    <a href="#checklist"><span>✓</span>Checklist ôn tập</a>
+  </nav>
+  <div class="progress-card"><div class="progress-row"><b>Tiến độ ôn tập</b><span id="sideCount">0/15</span></div><div class="bar"><i id="sideBar"></i></div><small style="color:var(--muted)">Đánh dấu các nội dung đã ôn xong.</small></div>
+</aside>
+<main>
+  <div class="topline"><span style="color:var(--muted);font-size:12px">TRANG ÔN TẬP • CHƯƠNG TRÌNH GDPT 2018</span><button onclick="window.print()">⎙ In / Lưu PDF</button></div>
+  <header class="hero">
+    <div class="eyebrow">TÀI LIỆU ÔN THI TỐT NGHIỆP THPT</div>
+    <h1>Toàn bộ dàn ý<br>Ngữ văn lớp 12</h1>
+    <p>Hệ thống các dạng Đọc hiểu, nghị luận xã hội, nghị luận văn học và phương pháp xác định đúng trọng tâm đề. Dùng để học, tra cứu nhanh và luyện viết.</p>
+    <div class="chips"><span class="chip">Đọc hiểu</span><span class="chip">Nghị luận xã hội</span><span class="chip">Nghị luận văn học</span><span class="chip">Tìm kiếm nội dung</span><span class="chip">Lưu tiến độ</span></div>
+  </header>
+  <div class="stats">
+    <div class="stat"><b>120 phút</b><small>Thời gian làm bài</small></div>
+    <div class="stat"><b>10 điểm</b><small>Tổng điểm bài thi</small></div>
+    <div class="stat"><b>3 phần kiến thức</b><small>Đọc hiểu • Viết • Kĩ năng</small></div>
+  </div>
+
+  <section class="section" id="cautruc">
+    <div class="section-head"><div><h2>01. Cấu trúc đề thi</h2><p>Nắm khung đề trước khi phân bổ thời gian ôn tập.</p></div><span class="tag">Tổng quan</span></div>
+    <div class="two">
+      <div class="mini"><h3 style="color:var(--blue)">Đọc hiểu • 4,0 điểm</h3><p>Đọc một văn bản và trả lời câu hỏi theo các mức độ nhận biết, thông hiểu, vận dụng. Có thể gặp văn bản văn học, nghị luận hoặc thông tin.</p></div>
+      <div class="mini"><h3 style="color:var(--green)">Viết • 6,0 điểm</h3><p>Thường gồm một đoạn văn khoảng 200 chữ (2,0 điểm) và một bài văn khoảng 600 chữ (4,0 điểm), theo yêu cầu cụ thể của đề.</p></div>
+    </div>
+    <div class="note warn"><b>Lưu ý:</b> Cần kiểm tra đề minh họa và hướng dẫn chính thức của đúng năm dự thi. Không mặc định mọi năm đều giữ nguyên tuyệt đối cấu trúc, số câu hoặc cách phân điểm.</div>
+  </section>
+
+  <section class="section" id="doc-hieu">
+    <div class="section-head"><div><h2>02. Dàn ý phần Đọc hiểu</h2><p>Phương pháp xử lí câu hỏi theo từng dạng.</p></div><span class="tag">Văn bản mới</span></div>
+    <details class="card" open><summary>2.1. Câu hỏi nhận biết</summary><div class="card-content">
+      <table><tr><th>Dạng câu hỏi</th><th>Cách trả lời</th></tr>
+      <tr><td>Thể thơ</td><td>Gọi đúng tên thể thơ; nêu dấu hiệu về số tiếng, số dòng, cách gieo vần khi cần.</td></tr>
+      <tr><td>Phương thức biểu đạt</td><td>Nêu phương thức chính hoặc các phương thức theo đúng yêu cầu.</td></tr>
+      <tr><td>Ngôi kể, người kể</td><td>Xác định ngôi thứ nhất/thứ ba; chỉ rõ người kể và vai trò.</td></tr>
+      <tr><td>Nhân vật trữ tình</td><td>Chỉ ra chủ thể đang bộc lộ cảm xúc, suy nghĩ trong văn bản thơ.</td></tr>
+      <tr><td>Biện pháp tu từ</td><td>Gọi tên và trích đúng từ ngữ/hình ảnh thể hiện.</td></tr>
+      <tr><td>Đề tài, chủ đề</td><td>Đề tài: phạm vi đời sống; chủ đề: vấn đề/tư tưởng trung tâm.</td></tr>
+      <tr><td>Luận điểm, thông tin</td><td>Chỉ ra ý kiến trọng tâm hoặc trích đúng thông tin có trong văn bản.</td></tr></table>
+    </div></details>
+    <details class="card"><summary>2.2. Câu hỏi thông hiểu</summary><div class="card-content">
+      <h3>Giải thích hình ảnh, câu thơ, câu văn</h3><ol><li>Giải thích nghĩa trực tiếp.</li><li>Làm rõ nghĩa hàm ẩn, biểu tượng nếu có.</li><li>Nêu ý nghĩa trong mạch nội dung toàn văn bản.</li></ol>
+      <h3>Phân tích tác dụng biện pháp tu từ</h3><ol><li>Gọi tên biện pháp tu từ.</li><li>Chỉ ra từ ngữ/hình ảnh cụ thể.</li><li>Nêu tác dụng hình thức: nhịp điệu, gợi hình, gợi cảm, tạo ấn tượng.</li><li>Nêu tác dụng nội dung: nhấn mạnh điều gì, thể hiện cảm xúc/thái độ nào.</li></ol>
+      <div class="note"><b>Mẫu:</b> Biện pháp tu từ ... được thể hiện qua hình ảnh/từ ngữ "...". Cách diễn đạt này làm cho câu văn/câu thơ ..., đồng thời nhấn mạnh ... Qua đó thể hiện ... của tác giả/nhân vật trữ tình.</div>
+      <h3>Nhận xét tình cảm, thái độ</h3><ul><li>Xác định tình cảm: yêu thương, trân trọng, tự hào, cảm thông, phê phán...</li><li>Dựa vào từ ngữ, hình ảnh, giọng điệu để lí giải.</li><li>Khái quát tư tưởng hoặc thái độ của người viết.</li></ul>
+      <h3>Vai trò của chi tiết, hình ảnh</h3><ul><li>Nêu nội dung chi tiết/hình ảnh.</li><li>Làm nổi bật nhân vật hoặc vấn đề nào.</li><li>Góp phần thể hiện chủ đề, thông điệp gì.</li></ul>
+    </div></details>
+    <details class="card"><summary>2.3. Câu hỏi vận dụng</summary><div class="card-content">
+      <ul><li><b>Rút ra thông điệp:</b> Nêu một thông điệp rõ ràng, giải thích vì sao có ý nghĩa.</li><li><b>Rút ra bài học:</b> Nêu bài học nhận thức và hành động.</li><li><b>Đồng tình/không đồng tình:</b> Nêu rõ quan điểm, lí giải bằng căn cứ hợp lí; có thể nhìn nhận mặt đúng và giới hạn.</li><li><b>Liên hệ bản thân:</b> Nêu nhận thức và việc làm cụ thể, tránh hô khẩu hiệu.</li><li><b>Đánh giá văn bản:</b> Nhận xét giá trị nội dung, hình thức và tác động tới người đọc.</li></ul>
+      <div class="note"><b>Mẫu thông điệp:</b> Thông điệp có ý nghĩa đối với em là ... Bởi lẽ ... Qua đó, mỗi người cần nhận thức ... và chủ động ... trong cuộc sống.</div>
+    </div></details>
+    <details class="card"><summary>2.4. Kiến thức theo loại văn bản</summary><div class="card-content">
+      <h3>Văn bản thơ</h3><p>Thể thơ, vần, nhịp, nhân vật trữ tình, mạch cảm xúc, cảm hứng chủ đạo, hình ảnh, biểu tượng, cấu tứ, ngôn ngữ và biện pháp tu từ.</p>
+      <h3>Văn bản truyện</h3><p>Cốt truyện, tình huống, nhân vật, chi tiết, ngôi kể, điểm nhìn, lời người kể chuyện, lời nhân vật, diễn biến tâm lí.</p>
+      <h3>Văn bản nghị luận</h3><p>Luận đề, luận điểm, lí lẽ, bằng chứng, cách lập luận, quan điểm và mục đích của người viết.</p>
+      <h3>Văn bản thông tin</h3><p>Nhan đề, thông tin chính, dữ liệu/số liệu, cách trình bày, mối quan hệ giữa dữ liệu và nội dung, độ tin cậy của thông tin.</p>
+    </div></details>
+  </section>
+
+  <section class="section" id="xa-hoi-200">
+    <div class="section-head"><div><h2>03. Đoạn văn nghị luận xã hội khoảng 200 chữ</h2><p>Dàn ý linh hoạt cho đoạn văn trình bày một vấn đề xã hội.</p></div><span class="tag">2,0 điểm • Tham khảo</span></div>
+    <details class="card" open><summary>Dàn ý cơ bản 3 phần</summary><div class="card-content">
+      <h3>Mở đoạn – Nêu vấn đề</h3><ul><li>Dẫn vào vấn đề ngắn gọn.</li><li>Giới thiệu đúng nội dung đề yêu cầu.</li><li>Nêu nhận định/quan điểm khái quát.</li></ul>
+      <h3>Thân đoạn – Triển khai vấn đề</h3><ol><li><b>Giải thích:</b> Vấn đề/khái niệm có nghĩa là gì?</li><li><b>Biểu hiện:</b> Được thể hiện như thế nào trong đời sống?</li><li><b>Phân tích:</b> Vì sao quan trọng? Ý nghĩa hoặc tác hại ra sao?</li><li><b>Dẫn chứng:</b> Chọn một dẫn chứng tiêu biểu, xác thực, liên quan trực tiếp.</li><li><b>Mở rộng/phản đề:</b> Nhìn nhận mặt trái hoặc ý kiến trái chiều khi phù hợp.</li><li><b>Bài học:</b> Rút ra nhận thức và hành động cụ thể.</li></ol>
+      <h3>Kết đoạn – Khẳng định</h3><ul><li>Khẳng định lại ý nghĩa/quan điểm.</li><li>Đưa ra định hướng hành động ngắn gọn.</li></ul>
+      <div class="note warn">Đoạn văn khoảng 200 chữ cần tập trung một vấn đề, có liên kết giữa các câu. Không biến đoạn văn thành bài văn nhiều phần tách rời hoặc liệt kê ý thiếu phân tích.</div>
+    </div></details>
+    <details class="card"><summary>Các nhóm chủ đề thường cần luyện</summary><div class="card-content">
+      <table><tr><th>Nhóm</th><th>Chủ đề gợi ý</th></tr>
+      <tr><td>Tư tưởng, đạo lí</td><td>Lòng biết ơn, trung thực, nhân ái, trách nhiệm, khiêm tốn.</td></tr>
+      <tr><td>Phẩm chất</td><td>Kiên trì, dũng cảm, tự tin, kỉ luật, nghị lực.</td></tr>
+      <tr><td>Tuổi trẻ</td><td>Ước mơ, lí tưởng, khát vọng, bản lĩnh, cống hiến.</td></tr>
+      <tr><td>Lối sống</td><td>Tự học, sáng tạo, hợp tác, sống tích cực.</td></tr>
+      <tr><td>Hiện tượng tiêu cực</td><td>Vô cảm, ích kỉ, lười biếng, bạo lực học đường, lệ thuộc mạng xã hội.</td></tr>
+      <tr><td>Vấn đề thời đại</td><td>AI, công nghệ, mạng xã hội, hội nhập, trách nhiệm công dân số.</td></tr></table>
+    </div></details>
+    <details class="card"><summary>Cách nhận diện đúng trọng tâm câu lệnh</summary><div class="card-content">
+      <table><tr><th>Đề yêu cầu</th><th>Trọng tâm triển khai</th></tr>
+      <tr><td>Suy nghĩ về ý nghĩa...</td><td>Giải thích, biểu hiện, vai trò, giá trị.</td></tr>
+      <tr><td>Vì sao cần...?</td><td>Nguyên nhân, lợi ích, hậu quả nếu thiếu.</td></tr>
+      <tr><td>Làm thế nào để...?</td><td>Giải pháp cụ thể, cách thực hiện, điều kiện.</td></tr>
+      <tr><td>Có đồng tình không?</td><td>Nêu quan điểm, lí giải, xem xét giới hạn/phản biện.</td></tr>
+      <tr><td>Trách nhiệm của tuổi trẻ...</td><td>Nhận thức, vai trò, hành động và trách nhiệm.</td></tr>
+      <tr><td>Bàn về hiện tượng...</td><td>Thực trạng, nguyên nhân, hậu quả, giải pháp.</td></tr></table>
+      <p><b>Nguyên tắc:</b> Đề hỏi giải pháp thì dành dung lượng chính cho giải pháp; đề hỏi ý nghĩa thì tập trung phân tích giá trị và vai trò. Không viết lan man những ý không phục vụ câu lệnh.</p>
+    </div></details>
+  </section>
+
+  <section class="section" id="xa-hoi-600">
+    <div class="section-head"><div><h2>04. Bài văn nghị luận xã hội khoảng 600 chữ</h2><p>Các dạng tư tưởng đạo lí, hiện tượng đời sống, tuổi trẻ và ý kiến.</p></div><span class="tag">4,0 điểm • Tham khảo</span></div>
+    <details class="card" open><summary>4.1. Dạng bàn về tư tưởng, đạo lí</summary><div class="card-content">
+      <h3>Mở bài</h3><ul><li>Dẫn dắt vào vấn đề.</li><li>Giới thiệu tư tưởng/đạo lí cần nghị luận.</li><li>Nêu quan điểm của người viết.</li></ul>
+      <h3>Thân bài</h3><ol><li><b>Giải thích:</b> Khái niệm, nội dung và ý nghĩa.</li><li><b>Biểu hiện:</b> Trong học tập, công việc, cuộc sống và quan hệ với mọi người.</li><li><b>Phân tích, chứng minh:</b> Vì sao cần có phẩm chất ấy? Giá trị với cá nhân và xã hội? Đưa dẫn chứng phù hợp.</li><li><b>Mở rộng, phản đề:</b> Phê phán biểu hiện trái ngược; chỉ ra cách hiểu hoặc thực hiện sai.</li><li><b>Bài học, giải pháp:</b> Nhận thức đúng, rèn luyện thường xuyên, hành động thiết thực.</li></ol>
+      <h3>Kết bài</h3><ul><li>Khẳng định giá trị của tư tưởng/đạo lí.</li><li>Liên hệ bản thân và định hướng hành động.</li></ul>
+    </div></details>
+    <details class="card"><summary>4.2. Dạng bàn về hiện tượng đời sống</summary><div class="card-content">
+      <h3>Mở bài</h3><p>Dẫn dắt, giới thiệu hiện tượng và nêu nhận định khái quát.</p>
+      <h3>Thân bài</h3><ol><li><b>Giải thích:</b> Hiện tượng là gì?</li><li><b>Thực trạng/biểu hiện:</b> Diễn ra như thế nào, trong phạm vi nào? Chỉ nêu số liệu khi có nguồn đáng tin.</li><li><b>Nguyên nhân chủ quan:</b> Nhận thức, ý thức, thói quen, hành vi cá nhân.</li><li><b>Nguyên nhân khách quan:</b> Gia đình, nhà trường, xã hội, môi trường.</li><li><b>Hậu quả/tác động:</b> Đối với cá nhân, gia đình và cộng đồng; nếu là hiện tượng tích cực thì phân tích lợi ích.</li><li><b>Giải pháp:</b> Cá nhân, gia đình, nhà trường, cộng đồng/cơ quan có trách nhiệm.</li><li><b>Phản đề:</b> Phê phán thái độ thờ ơ, cực đoan hoặc cách giải quyết thiếu căn cứ.</li><li><b>Bài học:</b> Nhận thức và hành động của bản thân.</li></ol>
+      <h3>Kết bài</h3><p>Khẳng định vấn đề và nhấn mạnh hành động cần thiết.</p>
+    </div></details>
+    <details class="card"><summary>4.3. Dạng nghị luận về tuổi trẻ</summary><div class="card-content">
+      <h3>Mở bài</h3><p>Dẫn dắt về tuổi trẻ, giới thiệu vấn đề và nêu quan điểm.</p>
+      <h3>Thân bài</h3><ol><li>Giải thích khái niệm/vấn đề.</li><li>Phân tích biểu hiện trong đời sống người trẻ.</li><li>Làm rõ vai trò, ý nghĩa đối với quá trình trưởng thành và cộng đồng.</li><li>Nhận diện cơ hội, thách thức và điều kiện để thực hiện.</li><li>Dẫn chứng người trẻ hoặc sự việc tiêu biểu, xác thực.</li><li>Phản biện quan niệm lệch lạc; tránh tuyệt đối hóa một phía.</li><li>Đề xuất cách rèn luyện và hành động phù hợp với học sinh.</li></ol>
+      <h3>Kết bài</h3><p>Khẳng định ý nghĩa và trách nhiệm của bản thân.</p>
+    </div></details>
+    <details class="card"><summary>4.4. Dạng bàn về một ý kiến/nhận định</summary><div class="card-content">
+      <h3>Mở bài</h3><p>Giới thiệu ý kiến và vấn đề cần bàn luận.</p>
+      <h3>Thân bài</h3><ol><li>Giải thích từ khóa và nội dung ý kiến.</li><li>Phân tích từng vế/nội dung trong nhận định.</li><li>Đánh giá tính đúng đắn, ý nghĩa và điều kiện áp dụng.</li><li>Đưa lí lẽ, dẫn chứng xác đáng.</li><li>Bàn luận mặt đúng, mặt chưa đầy đủ hoặc giới hạn của ý kiến.</li><li>Phản biện quan điểm trái chiều bằng lập luận hợp lí.</li><li>Rút ra bài học nhận thức và hành động.</li></ol>
+      <h3>Kết bài</h3><p>Khẳng định quan điểm sau khi bàn luận và liên hệ thực tiễn.</p>
+    </div></details>
+  </section>
+
+  <section class="section" id="van-hoc">
+    <div class="section-head"><div><h2>05. Dàn ý nghị luận văn học</h2><p>Phân tích theo đúng đối tượng và đặc trưng thể loại.</p></div><span class="tag">Trọng tâm phần Viết</span></div>
+    <details class="card" open><summary>5.1. Phân tích, đánh giá bài thơ hoặc đoạn thơ</summary><div class="card-content">
+      <h3>Mở bài</h3><ul><li>Dẫn dắt phù hợp.</li><li>Giới thiệu tác giả, tác phẩm/đoạn trích.</li><li>Nêu khái quát chủ đề, cảm hứng hoặc vấn đề cần phân tích.</li></ul>
+      <h3>Thân bài</h3>
+      <h4>Luận điểm 1. Khái quát</h4><ul><li>Hoàn cảnh sáng tác khi có căn cứ; vị trí đoạn thơ.</li><li>Nhân vật trữ tình, mạch cảm xúc, cảm hứng chủ đạo.</li></ul>
+      <h4>Luận điểm 2. Phân tích nội dung</h4><ul><li>Phân tích theo khổ thơ/mạch cảm xúc.</li><li>Làm rõ hình ảnh, từ ngữ, biểu tượng và ý nghĩa.</li><li>Chỉ ra cảm xúc, suy tư, tư tưởng và thông điệp.</li></ul>
+      <h4>Luận điểm 3. Phân tích nghệ thuật</h4><ul><li>Thể thơ, vần, nhịp, cấu tứ.</li><li>Ngôn ngữ, hình ảnh, giọng điệu.</li><li>Biện pháp tu từ và tác dụng gắn với nội dung.</li></ul>
+      <h4>Luận điểm 4. Đánh giá</h4><ul><li>Giá trị nội dung và nghệ thuật.</li><li>Phong cách/tài năng sáng tạo của tác giả khi có cơ sở.</li><li>Ý nghĩa của đoạn thơ đối với người đọc.</li></ul>
+      <h3>Kết bài</h3><p>Khẳng định giá trị và nêu cảm nhận/đánh giá chung.</p>
+      <div class="note">Không chỉ kể lại nội dung khổ thơ. Mỗi nhận xét cần gắn với từ ngữ, hình ảnh cụ thể và lí giải tác dụng.</div>
+    </div></details>
+    <details class="card"><summary>5.2. Phân tích truyện ngắn hoặc đoạn trích truyện</summary><div class="card-content">
+      <h3>Mở bài</h3><p>Giới thiệu tác giả, tác phẩm/đoạn trích và vấn đề cần phân tích.</p>
+      <h3>Thân bài</h3><ol><li><b>Khái quát:</b> Bối cảnh, vị trí đoạn trích, tình huống và nội dung chính.</li><li><b>Tình huống truyện:</b> Hoàn cảnh xuất hiện, tính chất, vai trò bộc lộ nhân vật/chủ đề.</li><li><b>Nhân vật:</b> Hoàn cảnh, hành động, lời nói, suy nghĩ, tâm trạng, quan hệ và sự chuyển biến.</li><li><b>Chi tiết tiêu biểu:</b> Nội dung, vị trí và ý nghĩa của chi tiết.</li><li><b>Nghệ thuật:</b> Ngôi kể, điểm nhìn, xây dựng nhân vật, cốt truyện, ngôn ngữ, giọng điệu.</li><li><b>Đánh giá:</b> Chủ đề, giá trị hiện thực/nhân văn khi phù hợp, thông điệp.</li></ol>
+      <h3>Kết bài</h3><p>Khẳng định giá trị tác phẩm và nêu cảm nhận.</p>
+    </div></details>
+    <details class="card"><summary>5.3. Phân tích một phương diện nghệ thuật của truyện</summary><div class="card-content">
+      <p>Áp dụng khi đề chỉ yêu cầu phân tích nhân vật, tình huống, người kể chuyện, điểm nhìn, ngôn ngữ hoặc một chi tiết.</p>
+      <ol><li>Giới thiệu ngắn tác giả, tác phẩm và phương diện được hỏi.</li><li>Giải thích đặc điểm/phương diện đó.</li><li>Chỉ ra biểu hiện cụ thể trong văn bản.</li><li>Phân tích dẫn chứng tiêu biểu.</li><li>Làm rõ tác dụng với nhân vật, nội dung và chủ đề.</li><li>Đánh giá hiệu quả nghệ thuật.</li></ol>
+      <div class="note warn">Đề hỏi điểm nhìn thì tập trung vào điểm nhìn; đề hỏi nhân vật thì tập trung vào nhân vật. Không biến bài viết thành phân tích toàn bộ tác phẩm.</div>
+    </div></details>
+    <details class="card"><summary>5.4. Phân tích tác phẩm kí</summary><div class="card-content">
+      <p>Áp dụng với tùy bút, tản văn, hồi kí, nhật kí, phóng sự và các văn bản kí khác.</p>
+      <ol><li>Giới thiệu tác giả, tác phẩm và vấn đề nghị luận.</li><li>Phân tích sự việc, con người, cảnh vật hoặc vấn đề được phản ánh.</li><li>Làm rõ cái tôi/cái nhìn của người viết.</li><li>Phân tích tính xác thực của chi tiết khi phù hợp.</li><li>Nhận xét sự kết hợp kể, tả, biểu cảm, suy ngẫm.</li><li>Phân tích ngôn ngữ, giọng điệu, chất trữ tình và thông điệp.</li><li>Đánh giá giá trị nội dung, nghệ thuật.</li></ol>
+    </div></details>
+    <details class="card"><summary>5.5. Phân tích tác phẩm kịch</summary><div class="card-content">
+      <ol><li>Giới thiệu tác giả, tác phẩm, đoạn trích.</li><li>Phân tích hoàn cảnh và tình huống kịch.</li><li>Làm rõ xung đột kịch và sự phát triển xung đột.</li><li>Phân tích nhân vật qua hành động, lời thoại, quan hệ.</li><li>Phân tích ngôn ngữ, chỉ dẫn sân khấu, hành động kịch.</li><li>Đánh giá cách giải quyết xung đột, tư tưởng và giá trị nghệ thuật.</li></ol>
+    </div></details>
+    <details class="card"><summary>5.6. So sánh, đánh giá hai tác phẩm/đoạn trích</summary><div class="card-content">
+      <h3>Mở bài</h3><p>Giới thiệu hai tác giả, tác phẩm và phương diện so sánh.</p>
+      <h3>Thân bài</h3><ol><li><b>Khái quát:</b> Bối cảnh, vị trí, nội dung liên quan của hai văn bản.</li><li><b>Điểm giống:</b> Đề tài, chủ đề, tư tưởng, hình tượng, cảm xúc hoặc nghệ thuật theo yêu cầu.</li><li><b>Điểm khác:</b> Cách nhìn, cách xây dựng hình tượng, giọng điệu, ngôn ngữ, hình thức nghệ thuật.</li><li><b>Lí giải:</b> Hoàn cảnh sáng tác, thời đại, phong cách và cá tính sáng tạo.</li><li><b>Đánh giá:</b> Giá trị riêng của mỗi tác phẩm và ý nghĩa của sự tương đồng/khác biệt.</li></ol>
+      <h3>Kết bài</h3><p>Khẳng định giá trị của hai tác phẩm và nhận xét chung.</p>
+      <div class="note">So sánh không nhằm kết luận tác phẩm nào hay hơn, mà để làm rõ điểm gặp gỡ và nét sáng tạo riêng.</div>
+    </div></details>
+    <details class="card"><summary>5.7. Phân tích đặc điểm thể loại</summary><div class="card-content">
+      <ol><li>Giới thiệu văn bản và đặc điểm thể loại cần làm rõ.</li><li>Giải thích đặc điểm thể loại.</li><li>Xác định biểu hiện trong văn bản, trích dẫn phù hợp.</li><li>Phân tích tác dụng của đặc điểm ấy đối với nội dung, cảm xúc, chủ đề.</li><li>Đánh giá sự phù hợp giữa hình thức thể loại và nội dung.</li></ol>
+    </div></details>
+  </section>
+
+  <section class="section" id="doan-van">
+    <div class="section-head"><div><h2>06. Đoạn văn nghị luận văn học khoảng 200 chữ</h2><p>Viết ngắn nhưng phải có nhận xét, dẫn chứng và phân tích.</p></div><span class="tag">Kĩ năng viết</span></div>
+    <details class="card" open><summary>6.1. Đoạn văn phân tích thơ</summary><div class="card-content"><ol><li>Mở đoạn: giới thiệu đoạn thơ và nội dung cần phân tích.</li><li>Phân tích hình ảnh, từ ngữ đặc sắc.</li><li>Làm rõ cảm xúc và mạch cảm xúc.</li><li>Chỉ ra nghệ thuật và phân tích tác dụng.</li><li>Đánh giá thông điệp/giá trị.</li><li>Kết đoạn: khẳng định nét đặc sắc.</li></ol></div></details>
+    <details class="card"><summary>6.2. Đoạn văn phân tích truyện</summary><div class="card-content"><ol><li>Mở đoạn: nêu vấn đề cần phân tích.</li><li>Giới thiệu ngắn bối cảnh/chi tiết liên quan.</li><li>Phân tích nhân vật, chi tiết hoặc nghệ thuật được yêu cầu.</li><li>Đưa dẫn chứng chính xác và lí giải ý nghĩa.</li><li>Đánh giá tư tưởng/thông điệp.</li><li>Kết đoạn: khẳng định giá trị của phương diện.</li></ol></div></details>
+    <details class="card"><summary>6.3. Đoạn văn về người kể chuyện và điểm nhìn</summary><div class="card-content"><ol><li>Xác định ngôi kể và người kể chuyện.</li><li>Xác định điểm nhìn (ai quan sát, cảm nhận, biết thông tin).</li><li>Chỉ ra dấu hiệu trong văn bản.</li><li>Phân tích tác dụng đối với việc kể chuyện, thể hiện tâm lí và tạo sự tin cậy/khoảng cách.</li><li>Đánh giá vai trò trong việc thể hiện chủ đề.</li></ol></div></details>
+  </section>
+
+  <section class="section" id="dac-biet">
+    <div class="section-head"><div><h2>07. Một số kiểu văn bản và yêu cầu đặc biệt</h2><p>Nhận diện hình thức giao tiếp mà đề yêu cầu.</p></div><span class="tag">Mở rộng</span></div>
+    <details class="card"><summary>7.1. Viết thư trao đổi</summary><div class="card-content"><ul><li><b>Mở đầu:</b> Địa điểm, thời gian nếu cần; lời chào và nêu mục đích viết thư.</li><li><b>Nội dung:</b> Giới thiệu vấn đề; trình bày quan điểm; đưa lí lẽ, bằng chứng; trao đổi và đề xuất giải pháp.</li><li><b>Kết thúc:</b> Lời cảm ơn/chúc, lời chào, kí tên theo yêu cầu.</li></ul></div></details>
+    <details class="card"><summary>7.2. Bài phát biểu/kêu gọi</summary><div class="card-content"><ul><li><b>Mở đầu:</b> Lời chào, giới thiệu hoạt động và ý nghĩa.</li><li><b>Nội dung:</b> Nêu vấn đề; thực trạng/lí do; ý nghĩa; trách nhiệm; hành động cụ thể; lời kêu gọi.</li><li><b>Kết thúc:</b> Khẳng định thông điệp và cảm ơn.</li></ul><p>Luôn điều chỉnh ngôn ngữ, cách xưng hô và hình thức theo đối tượng nghe, hoàn cảnh giao tiếp.</p></div></details>
+  </section>
+
+  <section class="section" id="kien-thuc">
+    <div class="section-head"><div><h2>08. Kiến thức nền cần nắm</h2><p>Các thuật ngữ thường dùng khi đọc hiểu và phân tích văn bản.</p></div><span class="tag">Ghi nhớ</span></div>
+    <details class="card" open><summary>Biện pháp tu từ</summary><div class="card-content"><table><tr><th>Biện pháp</th><th>Dấu hiệu/cách nhận diện cơ bản</th></tr>
+      <tr><td>So sánh</td><td>Đối chiếu hai sự vật có nét tương đồng, thường có từ như, là, tựa...</td></tr>
+      <tr><td>Ẩn dụ</td><td>Gọi tên sự vật này bằng tên sự vật khác dựa trên nét tương đồng.</td></tr>
+      <tr><td>Hoán dụ</td><td>Gọi tên dựa trên quan hệ gần gũi: bộ phận–toàn thể, vật chứa–vật bị chứa...</td></tr>
+      <tr><td>Nhân hóa</td><td>Gán đặc điểm, hành động, cách gọi của con người cho vật/con vật.</td></tr>
+      <tr><td>Điệp</td><td>Lặp từ ngữ, cấu trúc hoặc âm thanh có chủ ý.</td></tr>
+      <tr><td>Liệt kê</td><td>Sắp xếp nối tiếp nhiều từ/cụm từ cùng loại.</td></tr>
+      <tr><td>Nói quá/nói giảm</td><td>Phóng đại mức độ / diễn đạt nhẹ đi để tránh gây cảm giác nặng nề.</td></tr>
+      <tr><td>Đảo ngữ</td><td>Thay đổi trật tự cú pháp thông thường để nhấn mạnh.</td></tr>
+      <tr><td>Câu hỏi tu từ</td><td>Hình thức hỏi nhưng chủ yếu để khẳng định, phủ định hoặc bộc lộ cảm xúc.</td></tr></table></div></details>
+    <details class="card"><summary>Thể thơ và yếu tố thơ</summary><div class="card-content"><ul><li>Các thể thường gặp: lục bát, song thất lục bát, thơ năm chữ, bảy chữ, tám chữ, thơ tự do.</li><li>Vần: cách hiệp âm ở cuối hoặc giữa dòng.</li><li>Nhịp: cách ngắt nhịp, góp phần tạo nhạc điệu.</li><li>Nhân vật trữ tình: chủ thể bộc lộ cảm xúc trong bài thơ.</li><li>Mạch cảm xúc: sự vận động, phát triển của cảm xúc.</li><li>Cấu tứ: cách tổ chức, triển khai hình tượng và ý tưởng thơ.</li></ul></div></details>
+    <details class="card"><summary>Yếu tố truyện, kí, kịch và nghị luận</summary><div class="card-content">
+      <h3>Truyện</h3><p>Cốt truyện, tình huống, nhân vật, chi tiết, ngôi kể, điểm nhìn, lời kể và lời thoại.</p>
+      <h3>Kí</h3><p>Cái tôi người viết, tính xác thực, sự kết hợp kể–tả–biểu cảm, chất trữ tình và suy ngẫm.</p>
+      <h3>Kịch</h3><p>Xung đột, hành động kịch, nhân vật, lời thoại, chỉ dẫn sân khấu.</p>
+      <h3>Nghị luận</h3><p>Luận đề là vấn đề bao quát; luận điểm là ý chính; lí lẽ giải thích/chứng minh; bằng chứng là sự việc, dữ liệu hoặc dẫn liệu làm căn cứ.</p>
+    </div></details>
+  </section>
+
+  <section class="section" id="thoigian">
+    <div class="section-head"><div><h2>09. Phân bổ thời gian làm bài</h2><p>Phương án tham khảo cho bài thi 120 phút.</p></div><span class="tag">Linh hoạt</span></div>
+    <div class="mini">
+      <table><tr><th>Phần</th><th>Thời gian gợi ý</th><th>Lưu ý</th></tr>
+      <tr><td>Đọc hiểu</td><td>20–25 phút</td><td>Đọc kĩ lệnh hỏi, trả lời đúng trọng tâm.</td></tr>
+      <tr><td>Đoạn văn</td><td>20–25 phút</td><td>Lập ý nhanh, viết tập trung.</td></tr>
+      <tr><td>Bài văn</td><td>55–65 phút</td><td>Dành thời gian phân tích và dẫn chứng.</td></tr>
+      <tr><td>Kiểm tra</td><td>5–10 phút</td><td>Soát lỗi, thiếu ý, diễn đạt và chính tả.</td></tr></table>
+      <div class="note">Đây là gợi ý cá nhân hóa theo tốc độ viết; hãy luyện đề đủ thời gian để tìm nhịp làm bài phù hợp.</div>
+    </div>
+  </section>
+
+  <section class="section" id="trong-tam">
+    <div class="section-head"><div><h2>10. Công thức xác định trọng tâm đề</h2><p>Đọc đề, khoanh đúng đối tượng, thao tác và phạm vi.</p></div><span class="tag">Chống lạc đề</span></div>
+    <div class="two">
+      <div class="mini"><h3>① Đối tượng</h3><p>Đề yêu cầu phân tích ai/cái gì? Một hình ảnh, nhân vật, đoạn thơ, chi tiết, phương diện nghệ thuật hay vấn đề xã hội?</p></div>
+      <div class="mini"><h3>② Thao tác</h3><p>Phân tích, đánh giá, so sánh, chứng minh, giải thích hay bình luận? Mỗi thao tác có cách triển khai khác nhau.</p></div>
+      <div class="mini"><h3>③ Phạm vi</h3><p>Một câu thơ, một khổ, một đoạn trích hay toàn tác phẩm? Chỉ dùng dẫn chứng trong phạm vi được yêu cầu.</p></div>
+      <div class="mini"><h3>④ Từ khóa giới hạn</h3><p>Chú ý các từ: “nổi bật”, “qua”, “trong đoạn trích”, “theo anh/chị”, “từ đó”, “đánh giá”.</p></div>
+    </div>
+    <details class="card"><summary>Bảng nhận diện thao tác nghị luận</summary><div class="card-content"><table><tr><th>Từ khóa</th><th>Cách làm</th></tr><tr><td>Phân tích</td><td>Chia thành biểu hiện/khía cạnh, dẫn chứng và lí giải.</td></tr><tr><td>Đánh giá</td><td>Nhận xét giá trị, hiệu quả, mức độ thành công và căn cứ.</td></tr><tr><td>Chứng minh</td><td>Dùng lí lẽ và bằng chứng xác đáng để làm sáng tỏ nhận định.</td></tr><tr><td>So sánh</td><td>Chỉ ra giống, khác và lí giải nguyên nhân.</td></tr><tr><td>Bình luận</td><td>Nêu quan điểm, đánh giá, mở rộng và phản biện.</td></tr><tr><td>Giải thích</td><td>Cắt nghĩa khái niệm, từ khóa, nội dung và ý nghĩa.</td></tr><tr><td>Làm sáng tỏ</td><td>Phân tích dẫn chứng để chứng minh nhận định.</td></tr></table></div></details>
+  </section>
+
+  <section class="section" id="checklist">
+    <div class="section-head"><div><h2>11. Checklist ôn tập</h2><p>Đánh dấu sau khi đã hiểu và tự làm được, không chỉ đọc qua.</p></div><span class="tag">Lưu trên thiết bị</span></div>
+    <div class="progress-row"><b id="checkText">0/15 nội dung hoàn thành</b><button class="action" onclick="resetChecks()">Đặt lại</button></div>
+    <div class="bar"><i id="mainBar"></i></div>
+    <div class="checklist" id="checklistItems"></div>
+  </section>
+  <footer>Kho dàn ý ôn thi Ngữ văn 12 • Tài liệu hệ thống hóa để tự học. Luôn đối chiếu đề minh họa, hướng dẫn chấm và cấu trúc chính thức của năm dự thi. Không có dàn ý nào thay thế việc đọc kĩ ngữ liệu và trả lời đúng yêu cầu đề.</footer>
+</main>
+</div>
+<script>
+const tasks=[
+"Nắm các mức độ câu hỏi Đọc hiểu","Nhận diện thể thơ, ngôi kể, phương thức biểu đạt","Phân tích tác dụng biện pháp tu từ","Trả lời câu hỏi thông điệp và bài học","Viết đoạn nghị luận xã hội khoảng 200 chữ","Viết bài nghị luận xã hội khoảng 600 chữ","Phân tích, đánh giá thơ","Phân tích truyện và nhân vật","Phân tích tình huống, chi tiết truyện","Phân tích người kể chuyện và điểm nhìn","Phân tích kí và kịch","So sánh hai tác phẩm/đoạn trích","Viết đoạn nghị luận văn học","Nhận diện thao tác và trọng tâm đề","Luyện đề hoàn chỉnh trong thời gian quy định"
+];
+const key="van12_checklist_v1";
+let completed=JSON.parse(localStorage.getItem(key)||"[]");
+const list=document.getElementById("checklistItems");
+tasks.forEach((t,i)=>{
+ const label=document.createElement("label");label.className="check"+(completed.includes(i)?" done":"");
+ const input=document.createElement("input");input.type="checkbox";input.checked=completed.includes(i);
+ input.addEventListener("change",()=>{completed=input.checked?[...completed,i]:completed.filter(x=>x!==i);localStorage.setItem(key,JSON.stringify(completed));label.classList.toggle("done",input.checked);updateProgress()});
+ label.append(input,document.createTextNode(t));list.append(label);
+});
+function updateProgress(){const n=completed.length,p=n/tasks.length*100;document.getElementById("checkText").textContent=`${n}/${tasks.length} nội dung hoàn thành`;document.getElementById("mainBar").style.width=p+"%";document.getElementById("sideBar").style.width=p+"%";document.getElementById("sideCount").textContent=`${n}/${tasks.length}`}
+function resetChecks(){if(confirm("Bạn muốn đặt lại toàn bộ tiến độ ôn tập?")){completed=[];localStorage.removeItem(key);document.querySelectorAll("#checklistItems input").forEach(x=>{x.checked=false;x.closest("label").classList.remove("done")});updateProgress()}}
+updateProgress();
+const search=document.getElementById("search");
+search.addEventListener("input",()=>{
+ const q=search.value.trim().toLocaleLowerCase("vi");
+ document.querySelectorAll("main .section").forEach(section=>{
+  let matches=0;
+  section.querySelectorAll(".card").forEach(card=>{
+   const hit=!q||card.innerText.toLocaleLowerCase("vi").includes(q);
+   card.classList.toggle("hidden",!hit);if(hit)matches++;
+   if(q&&hit)card.open=true;
+  });
+  const headingHit=section.querySelector("h2").innerText.toLocaleLowerCase("vi").includes(q);
+  section.classList.toggle("hidden",!!q&&!matches&&!headingHit);
+ });
+});
+const links=[...document.querySelectorAll(".nav a")];
+links.forEach(a=>a.addEventListener("click",()=>{links.forEach(x=>x.classList.remove("active"));a.classList.add("active")}));
+</script>
+</body>
+</html>
